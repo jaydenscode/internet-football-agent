@@ -103,9 +103,22 @@ def _pick_best(query: str, candidates: List[Dict]):
 
 
 def find_photo(query: str, max_candidates: int = 6) -> Optional[Dict]:
-    """Returns {"path", "url", "page", "title", "query", "fx", "fy"} or None (fx/fy = subject position)."""
+    """Returns {"path", "url", "page", "title", "query", "fx", "fy"} or None (fx/fy = subject position).
+
+    If the specific search (e.g. 'Kyler Murray Minnesota Vikings 2026') finds nothing usable,
+    retries with just the name ('Kyler Murray'), since brand-new team photos are often scarce."""
     if not query.strip():
         return None
+    found = _find_photo(query, max_candidates)
+    words = query.split()
+    if found is None and len(words) > 2:
+        name = " ".join(words[:2])
+        print(f"[photos] retrying with just {name!r}")
+        found = _find_photo(name, max_candidates)
+    return found
+
+
+def _find_photo(query: str, max_candidates: int) -> Optional[Dict]:
     try:
         results = search_images(query)
     except Exception as e:
