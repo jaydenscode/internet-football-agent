@@ -1,0 +1,56 @@
+[
+  {
+    "date": "2026-12-04",
+    "time": "13:36",
+    "post_id": "dry-run:/Users/jaydenlichlyter/Facebook Agent/output/2026-12-04_133728",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "headline",
+    "topic_key": "hurts-medical-review",
+    "title": "NFL & NFLPA launch independent review of Jalen Hurts' blood clot diagnosis",
+    "caption": "The Jalen Hurts blood clot situation is officially getting an outside look \ud83d\udc40\n\nThe NFL and NFLPA picked three independent medical experts to review his diagnosis, including his playing in London in Week 5 and whether travel played a role.\n\nHurts is on blood thinners and expected to miss the rest of the season. Rooting for a full recovery \ud83d\ude4f\n\nWhen a player gets a diagnosis like this, who should have the final say on whether he plays: team doctors or independent doctors?\n\n#FlyEaglesFly #NFL",
+    "why": "It's the most-covered story in football today, and asking who should decide whether a player plays is a real debate that Eagles fans and everyone else will have opinions on.",
+    "sources": [
+      "https://www.espn.com/nfl/story/_/id/50685354/nflpa-nfl-launch-review-jalen-hurts-medical-diagnosis",
+      "https://www.nfl.com/news/jalen-hurts-nfl-nflpa-launch-joint-independent-review-blood-clot-diagnosis",
+      "https://www.scrippsnews.com/sports/nfl-nflpa-launch-independent-review-of-jalen-hurts-blood-clot-diagnosis",
+      "https://www.fox29.com/news/nfl-nflpa-launch-independent-review-jalen-hurts-blood-clot-diagnosis",
+      "https://www.cbsnews.com/news/jalen-hurts-blood-clots-eagles-dvt/"
+    ],
+    "photos": [
+      {
+        "query": "Jalen Hurts Eagles",
+        "url": "https://www.nbc.com/sites/nbcblog/files/2025/02/jalen-hurts-2.jpg",
+        "page": "https://www.nbc.com/nbc-insider/everything-to-know-about-philadelphia-eagles-qb-jalen-hurts"
+      }
+    ],
+    "dry_run": true
+  },
+  {
+    "date": "2026-12-04",
+    "time": "13:37",
+    "post_id": "521972034336183_122198290028746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "headline",
+    "topic_key": "hurts-medical-review",
+    "title": "NFL & NFLPA launch independent review of Jalen Hurts' blood clot diagnosis",
+    "caption": "The Jalen Hurts blood clot situation is officially getting an outside look \ud83d\udc40\n\nThe NFL and NFLPA picked three independent medical experts to review his diagnosis, including his playing in London in Week 5 and whether travel played a role.\n\nHurts is on blood thinners and expected to miss the rest of the season. Rooting for a full recovery \ud83d\ude4f\n\nWhen a player gets a diagnosis like this, who should have the final say on whether he plays: team doctors or independent doctors?\n\n#FlyEaglesFly #NFL",
+    "why": "It's the most-covered story in football today, and asking who should decide whether a player plays is a real debate that Eagles fans and everyone else will have opinions on.",
+    "sources": [
+      "https://www.espn.com/nfl/story/_/id/50685354/nflpa-nfl-launch-review-jalen-hurts-medical-diagnosis",
+      "https://www.nfl.com/news/jalen-hurts-nfl-nflpa-launch-joint-independent-review-blood-clot-diagnosis",
+      "https://www.scrippsnews.com/sports/nfl-nflpa-launch-independent-review-of-jalen-hurts-blood-clot-diagnosis",
+      "https://www.fox29.com/news/nfl-nflpa-launch-independent-review-jalen-hurts-blood-clot-diagnosis",
+      "https://www.cbsnews.com/news/jalen-hurts-blood-clots-eagles-dvt/"
+    ],
+    "photos": [
+      {
+        "query": "Jalen Hurts Eagles",
+        "url": "https://www.nbc.com/sites/nbcblog/files/2025/02/jalen-hurts-2.jpg",
+        "page": "https://www.nbc.com/nbc-insider/everything-to-know-about-philadelphia-eagles-qb-jalen-hurts"
+      }
+    ],
+    "dry_run": false
+  }
+]

@@ -1,0 +1,70 @@
+name: Football page agent
+
+on:
+  schedule:
+    # Every 30 minutes. The agent itself decides whether a post is due (3-5 per day).
+    - cron: "13,43 * * * *"
+  workflow_dispatch:
+    inputs:
+      command:
+        description: "What to run"
+        type: choice
+        default: tick
+        options: [tick, now, now --evergreen, now --trending, plan, trends, check]
+
+permissions:
+  contents: write   # lets the agent save its post history back to the repo
+
+concurrency:
+  group: football-agent
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+      DRY_RUN: ${{ vars.DRY_RUN || 'true' }}
+      PAGE_NAME: ${{ vars.PAGE_NAME }}
+      PAGE_HANDLE: ${{ vars.PAGE_HANDLE }}
+      TIMEZONE: ${{ vars.TIMEZONE }}
+      BRAND_PRIMARY: ${{ vars.BRAND_PRIMARY }}
+      BRAND_SECONDARY: ${{ vars.BRAND_SECONDARY }}
+      BRAND_BG: ${{ vars.BRAND_BG }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: |
+          pip install -q -r requirements.txt
+          mkdir -p assets/fonts
+          [ -f assets/fonts/Anton-Regular.ttf ] || curl -sfL -o assets/fonts/Anton-Regular.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf
+          [ -f assets/fonts/ArchivoBlack-Regular.ttf ] || curl -sfL -o assets/fonts/ArchivoBlack-Regular.ttf https://github.com/google/fonts/raw/main/ofl/archivoblack/ArchivoBlack-Regular.ttf
+
+      - name: Run agent
+        run: python run.py ${{ github.event.inputs.command || 'tick' }}
+
+      - name: Save post history
+        if: always()
+        run: |
+          git config user.name "football-agent"
+          git config user.email "football-agent@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || (git commit -q -m "agent: update post history [skip ci]" && git push -q)
+
+      - name: Keep the generated post for review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: post-${{ github.run_id }}
+          path: output/
+          if-no-files-found: ignore
+          retention-days: 7
