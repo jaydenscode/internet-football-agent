@@ -72,39 +72,49 @@ def _thumb_b64(img: Image.Image) -> str:
     return base64.standard_b64encode(buf.getvalue()).decode()
 
 
+MIN_SCORE = 4   # out of 10; below this a photo is not used
+
+
 def _pick_best(query: str, candidates: List[Dict]):
-    """Asks Claude which candidate makes the best graphic photo. Returns (index or -1, focus_x, focus_y)."""
+    """Asks Claude to score each candidate as the photo for a graphic.
+    Returns (index of the best, its score 0-10, focus_x, focus_y)."""
     content = [{"type": "text", "text": (
         f'These are image search results for "{query}". One will be the photo on a football Facebook '
-        "graphic. Pick the best one. It must be a real photograph that shows the subject of the search "
-        "(not a trading card, drawing, collage, screenshot or graphic) and must not have a watermark. "
-        "Among those, prefer: the subject large and in focus, an action, sideline or game photo in the "
-        "uniform/team that fits the search, and little or no overlaid text (small text near an edge is fine "
-        "because the image gets cropped). A good real news photo of the subject is much better than nothing, "
-        "so only answer -1 when none of the images actually shows the subject or every one is unusable. "
-        "Also give the position of the main subject's head/upper body in that image as fractions of "
-        "width and height (0-1), so the graphic can be cropped around them. "
-        'Answer with JSON only: {"pick": <number>, "x": <0-1>, "y": <0-1>} or {"pick": -1} if none are usable.')}]
+        "graphic. Score every image from 0 to 10 for that use:\n"
+        "- 0-2: not a real photograph of the subject (wrong person or team, trading card, drawing, "
+        "collage, screenshot, graphic, logo) or has a watermark.\n"
+        "- 3-5: a real photo of the subject, but weak (small or blurry subject, lots of overlaid text, odd crop).\n"
+        "- 6-10: a good real photo of the subject; higher for a large, sharp subject in an action, sideline "
+        "or game shot in the uniform/team that fits the search. Small text near an edge is fine (it gets cropped).\n"
+        "Then for the highest-scoring image give the position of the main subject's head/upper body as "
+        "fractions of width and height (0-1), so the graphic can be cropped around them.\n"
+        'Answer with JSON only: {"scores": [<one number per image, in order>], "best": <index>, '
+        '"x": <0-1>, "y": <0-1>}')}]
     for i, c in enumerate(candidates):
         content.append({"type": "text", "text": f"Image {i} - search title: {c['title'][:120]}"})
         content.append({"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
                                                     "data": _thumb_b64(c["img"])}})
     resp = anthropic.Anthropic(max_retries=3).messages.create(
-        model=config.MODEL, max_tokens=2000, output_config={"effort": "low"},
+        model=config.MODEL, max_tokens=3000, output_config={"effort": "low"},
         messages=[{"role": "user", "content": content}],
     )
     text = "".join(b.text for b in resp.content if b.type == "text")
-    m = re.search(r"\{[^{}]*\}", text, re.S)
+    m = re.search(r"\{.*\}", text, re.S)
     try:
         d = json.loads(m.group(0)) if m else {}
     except ValueError:
         d = {}
-    if "pick" not in d:
+    scores = [float(x) for x in d.get("scores", []) if isinstance(x, (int, float))][:len(candidates)]
+    if not scores:
         print(f"[photos] picker gave no usable answer: {text[:200]!r}")
-    pick = int(d.get("pick", -1))
+        return 0, float(MIN_SCORE), 0.5, 0.35      # no verdict: use the first (top search) result
+    best = max(range(len(scores)), key=lambda i: scores[i])
     fx = min(1.0, max(0.0, float(d.get("x", 0.5))))
     fy = min(1.0, max(0.0, float(d.get("y", 0.35))))
-    return (pick if -1 <= pick < len(candidates) else -1), fx, fy
+    if d.get("best") != best:                          # crop position was given for another image
+        fx, fy = 0.5, 0.35
+    print(f"[photos] scores {scores}")
+    return best, scores[best], fx, fy
 
 
 def find_photo(query: str, batch: int = 6, batches: int = 3) -> Optional[Dict]:
@@ -132,6 +142,7 @@ def _find_photo(query: str, batch: int, batches: int) -> Optional[Dict]:
         return None
     print(f"[photos] {query!r}: {len(results)} results")
     tried = 0
+    top = None                                         # (score, candidate, fx, fy)
     pending = iter(results)
     for _ in range(batches):
         candidates = []
@@ -152,19 +163,23 @@ def _find_photo(query: str, batch: int, batches: int) -> Optional[Dict]:
                 c["img"].copy().resize((400, int(400 * c["img"].height / c["img"].width))).save(dbg / f"{name}.jpg")
                 print(f"[photos] candidate {name} {c['img'].size} {c['url'][:100]}")
         try:
-            pick, fx, fy = _pick_best(query, candidates)
+            i, score, fx, fy = _pick_best(query, candidates)
         except Exception as e:
             print(f"[photos] picker failed ({e}); using first result")
-            pick, fx, fy = 0, 0.5, 0.35
-        if pick >= 0:
-            best = candidates[pick]
-            path = CACHE / (hashlib.md5(best["url"].encode()).hexdigest() + ".jpg")
-            best["img"].save(path, "JPEG", quality=92)
-            print(f"[photos] {query!r} -> {best['url'][:90]}")
-            return {"path": str(path), "url": best["url"], "page": best["page"], "title": best["title"],
-                    "query": query, "fx": fx, "fy": fy}
-    print(f"[photos] no good photo for {query!r} after looking at {tried} images")
-    return None
+            i, score, fx, fy = 0, float(MIN_SCORE), 0.5, 0.35
+        if top is None or score > top[0]:
+            top = (score, candidates[i], fx, fy)
+        if score >= 7:                                 # good enough; stop looking
+            break
+    if top is None or top[0] < MIN_SCORE:
+        print(f"[photos] no good photo for {query!r} after looking at {tried} images")
+        return None
+    score, best, fx, fy = top
+    path = CACHE / (hashlib.md5(best["url"].encode()).hexdigest() + ".jpg")
+    best["img"].save(path, "JPEG", quality=92)
+    print(f"[photos] {query!r} -> (score {score:g}) {best['url'][:90]}")
+    return {"path": str(path), "url": best["url"], "page": best["page"], "title": best["title"],
+            "query": query, "fx": fx, "fy": fy}
 
 
 if __name__ == "__main__":
