@@ -16,6 +16,9 @@ on:
         type: choice
         default: loop
         options: [loop, tick, now, now --evergreen, now --trending, plan, trends, check]
+      minutes:
+        description: "How long a loop run lasts before handing over (minutes)"
+        default: "330"
 
 permissions:
   contents: write   # lets the agent save its post history back to the repo
@@ -64,6 +67,8 @@ jobs:
           git config user.email "football-agent@users.noreply.github.com"
 
       - name: Run agent
+        env:
+          LOOP_MINUTES: ${{ inputs.minutes || '330' }}
         run: |
           save() {
             git add data/
@@ -78,12 +83,13 @@ jobs:
             save
             exit $status
           fi
-          end=$((SECONDS + 330 * 60))       # 5.5 hours, then hand over to the next run
+          end=$((SECONDS + ${LOOP_MINUTES:-330} * 60))   # 5.5 hours by default, then hand over to the next run
           while [ $SECONDS -lt $end ]; do
             git pull -q --rebase origin "${GITHUB_REF_NAME}" || true
             python run.py tick || echo "[loop] tick failed; will try again next round"
             save
-            sleep 600
+            left=$(( end - SECONDS ))
+            if [ $left -gt 0 ]; then sleep $(( left < 600 ? left : 600 )); fi
           done
 
       - name: Start the next loop run
