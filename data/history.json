@@ -99,5 +99,23 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-05",
+    "time": "11:48",
+    "post_id": "521972034336183_122198400746746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "stat",
+    "topic_key": "belichick-nfl-return-2027",
+    "title": "Multiple NFL teams have reportedly reached out to Belichick about a 2027 return.",
+    "caption": "The hoodie might be coming back to Sundays \ud83d\udc40\n\nTom Pelissero reports that multiple NFL teams have reached out to Bill Belichick about a 2027 return, and he's 14 wins short of Shula's all-time record.\n\nCowboys, Jets, Titans, Colts or Chargers: which team should call him first? \ud83c\udfc8\n\n#NFL #Belichick",
+    "why": "Belichick is the biggest story of the morning, and every fan of a team on the hot seat will argue about where he lands and whether he still has it.",
+    "sources": [
+      "https://www.cbssports.com/nfl/news/nfl-teams-have-expressed-interest-bill-belichick-landing-spots-cowboys-jets-titans/",
+      "https://www.boston.com/sports/new-england-patriots/2026/12/05/nfl-patriots-bill-belichick-coaching-vacancy-consideration/"
+    ],
+    "photos": [],
+    "dry_run": false
   }
 ]
