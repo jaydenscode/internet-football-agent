@@ -72,5 +72,32 @@
     ],
     "photos": [],
     "dry_run": true
+  },
+  {
+    "date": "2026-12-04",
+    "time": "20:05",
+    "post_id": "521972034336183_122198322968746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "hot_take",
+    "topic_key": "ohio-state-bowl-opt-out",
+    "title": "Ohio State skipping a bowl is the right call",
+    "caption": "Ohio State started the year at No. 1 and just said \"no thanks\" to a bowl game \ud83d\ude33\n\nThe Buckeyes went 8-4 and they're done. The school pointed to surgeries, guys heading to the draft and portal departures leaving key spots thin. They were reportedly lined up for the Citrus Bowl, probably against Alabama.\n\nPer AP, they're the first preseason AP No. 1 to skip a bowl since Notre Dame in 1971.\n\nSmart move or bad look? \ud83d\udc40\n\n#CFB #GoBucks",
+    "why": "The CFB world is split on Ohio State skipping a bowl, and a clear take invites fans to argue \"smart move\" vs \"loser mentality\" in the comments.",
+    "sources": [
+      "https://www.wdef.com/ohio-state-opts-out-of-playing-in-a-bowl-game/",
+      "https://www.on3.com/news/ohio-state-opts-out-of-its-bowl-game-setting-off-a-domino-effect-across-the-big-ten/",
+      "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ohio-state-opts-out-of-bowl-game-likely-ending-jeremiah-smiths-college-career",
+      "https://www.wosu.org/sports/2026-12-04/ohio-state-opts-out-of-playing-in-a-bowl-game",
+      "https://www.nationalfootballpost.com/2026/12/04/ohio-state-cites-health-and-safety-in-opting-out-of-bowl-game"
+    ],
+    "photos": [
+      {
+        "query": "Ryan Day Ohio State Buckeyes",
+        "url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iJwWV.img?w=768&h=512&m=6",
+        "page": "https://www.msn.com/en-us/sports/college-sports/ryan-day-ohio-state-s-signees-aren-t-frontrunners/ar-AA2iJn5T"
+      }
+    ],
+    "dry_run": false
   }
 ]
