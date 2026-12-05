@@ -69,6 +69,7 @@ jobs:
       - name: Run agent
         env:
           LOOP_MINUTES: ${{ inputs.minutes || '330' }}
+          PHOTO_DEBUG: ${{ inputs.command == 'photos' && '1' || '' }}
         run: |
           save() {
             git add data/

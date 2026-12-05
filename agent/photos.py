@@ -8,6 +8,7 @@ import hashlib
 import html
 import io
 import json
+import os
 import re
 from typing import Dict, List, Optional
 
@@ -143,6 +144,13 @@ def _find_photo(query: str, batch: int, batches: int) -> Optional[Dict]:
         if not candidates:
             break
         tried += len(candidates)
+        if os.getenv("PHOTO_DEBUG"):
+            dbg = config.OUTPUT_DIR / "photo_debug"
+            dbg.mkdir(parents=True, exist_ok=True)
+            for c in candidates:
+                name = hashlib.md5(c["url"].encode()).hexdigest()[:10]
+                c["img"].copy().resize((400, int(400 * c["img"].height / c["img"].width))).save(dbg / f"{name}.jpg")
+                print(f"[photos] candidate {name} {c['img'].size} {c['url'][:100]}")
         try:
             pick, fx, fy = _pick_best(query, candidates)
         except Exception as e:
