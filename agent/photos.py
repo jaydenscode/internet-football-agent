@@ -74,11 +74,13 @@ def _thumb_b64(img: Image.Image) -> str:
 def _pick_best(query: str, candidates: List[Dict]):
     """Asks Claude which candidate makes the best graphic photo. Returns (index or -1, focus_x, focus_y)."""
     content = [{"type": "text", "text": (
-        f'These are image search results for "{query}". They will be used as the photo on a '
-        "football Facebook graphic. Pick the single best one: a real photograph (not a trading card, "
-        "drawing, collage, screenshot or graphic), the search title clearly matches the subject, "
-        "the subject is large and well-framed, the image is sharp, and there is no watermark or large overlaid text. "
-        "Prefer action or game photos in the uniform that fits the search. "
+        f'These are image search results for "{query}". One will be the photo on a football Facebook '
+        "graphic. Pick the best one. It must be a real photograph that shows the subject of the search "
+        "(not a trading card, drawing, collage, screenshot or graphic) and must not have a watermark. "
+        "Among those, prefer: the subject large and in focus, an action, sideline or game photo in the "
+        "uniform/team that fits the search, and little or no overlaid text (small text near an edge is fine "
+        "because the image gets cropped). A good real news photo of the subject is much better than nothing, "
+        "so only answer -1 when none of the images actually shows the subject or every one is unusable. "
         "Also give the position of the main subject's head/upper body in that image as fractions of "
         "width and height (0-1), so the graphic can be cropped around them. "
         'Answer with JSON only: {"pick": <number>, "x": <0-1>, "y": <0-1>} or {"pick": -1} if none are usable.')}]
@@ -91,63 +93,70 @@ def _pick_best(query: str, candidates: List[Dict]):
         messages=[{"role": "user", "content": content}],
     )
     text = "".join(b.text for b in resp.content if b.type == "text")
-    m = re.search(r"\{.*\}", text, re.S)
+    m = re.search(r"\{[^{}]*\}", text, re.S)
     try:
         d = json.loads(m.group(0)) if m else {}
     except ValueError:
         d = {}
+    if "pick" not in d:
+        print(f"[photos] picker gave no usable answer: {text[:200]!r}")
     pick = int(d.get("pick", -1))
     fx = min(1.0, max(0.0, float(d.get("x", 0.5))))
     fy = min(1.0, max(0.0, float(d.get("y", 0.35))))
     return (pick if -1 <= pick < len(candidates) else -1), fx, fy
 
 
-def find_photo(query: str, max_candidates: int = 6) -> Optional[Dict]:
+def find_photo(query: str, batch: int = 6, batches: int = 3) -> Optional[Dict]:
     """Returns {"path", "url", "page", "title", "query", "fx", "fy"} or None (fx/fy = subject position).
 
-    If the specific search (e.g. 'Kyler Murray Minnesota Vikings 2026') finds nothing usable,
-    retries with just the name ('Kyler Murray'), since brand-new team photos are often scarce."""
+    Looks at up to `batches` groups of `batch` downloaded results, asking Claude to pick from each
+    group in turn. If the specific search (e.g. 'Kyler Murray Minnesota Vikings 2026') finds nothing
+    usable, retries with just the name ('Kyler Murray'), since brand-new team photos are often scarce."""
     if not query.strip():
         return None
-    found = _find_photo(query, max_candidates)
+    found = _find_photo(query, batch, batches)
     words = query.split()
     if found is None and len(words) > 2:
         name = " ".join(words[:2])
         print(f"[photos] retrying with just {name!r}")
-        found = _find_photo(name, max_candidates)
+        found = _find_photo(name, batch, batches)
     return found
 
 
-def _find_photo(query: str, max_candidates: int) -> Optional[Dict]:
+def _find_photo(query: str, batch: int, batches: int) -> Optional[Dict]:
     try:
-        results = search_images(query)
+        results = search_images(query, limit=60)
     except Exception as e:
         print(f"[photos] search failed for {query!r}: {e}")
         return None
-    candidates = []
-    for res in results:
-        img = _download(res["url"])
-        if img is not None:
-            candidates.append({**res, "img": img})
-        if len(candidates) >= max_candidates:
+    print(f"[photos] {query!r}: {len(results)} results")
+    tried = 0
+    pending = iter(results)
+    for _ in range(batches):
+        candidates = []
+        for res in pending:
+            img = _download(res["url"])
+            if img is not None:
+                candidates.append({**res, "img": img})
+            if len(candidates) >= batch:
+                break
+        if not candidates:
             break
-    if not candidates:
-        print(f"[photos] no usable images for {query!r}")
-        return None
-    try:
-        pick, fx, fy = _pick_best(query, candidates)
-    except Exception as e:
-        print(f"[photos] picker failed ({e}); using first result")
-        pick, fx, fy = 0, 0.5, 0.35
-    if pick < 0:
-        print(f"[photos] none of the results for {query!r} were good enough")
-        return None
-    best = candidates[pick]
-    path = CACHE / (hashlib.md5(best["url"].encode()).hexdigest() + ".jpg")
-    best["img"].save(path, "JPEG", quality=92)
-    print(f"[photos] {query!r} -> {best['url'][:90]}")
-    return {"path": str(path), "url": best["url"], "page": best["page"], "title": best["title"],
-            "query": query, "fx": fx, "fy": fy}
+        tried += len(candidates)
+        try:
+            pick, fx, fy = _pick_best(query, candidates)
+        except Exception as e:
+            print(f"[photos] picker failed ({e}); using first result")
+            pick, fx, fy = 0, 0.5, 0.35
+        if pick >= 0:
+            best = candidates[pick]
+            path = CACHE / (hashlib.md5(best["url"].encode()).hexdigest() + ".jpg")
+            best["img"].save(path, "JPEG", quality=92)
+            print(f"[photos] {query!r} -> {best['url'][:90]}")
+            return {"path": str(path), "url": best["url"], "page": best["page"], "title": best["title"],
+                    "query": query, "fx": fx, "fy": fy}
+    print(f"[photos] no good photo for {query!r} after looking at {tried} images")
+    return None
 
 
 if __name__ == "__main__":

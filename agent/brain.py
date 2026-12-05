@@ -36,7 +36,8 @@ SUBMIT_POST_TOOL = {
                                               "option A then option B (e.g. 'Tim Tebow Florida Gators', 'Vince Young Texas Longhorns'). "
                                               "headline/stat/hot_take: one, for the main player, coach or moment, with the team/era "
                                               "that fits the post (e.g. 'Jalen Hurts Eagles'). lineup or text posts: []. "
-                                              "Use [] when there is no specific person or team to show.")},
+                                              "Every other graphic needs one: when the post is not about one person, "
+                                              "search for the team, stadium or moment (e.g. 'Ohio State Buckeyes football game').")},
             "graphic": {
                 "type": "object",
                 "additionalProperties": False,
@@ -80,9 +81,10 @@ uncertain stats in evergreen posts; opinions and well-known history are fine.
 posted earlier today.
 3. Pick the format: about 3 of every 4 posts should be graphics; text-only posts work best for \
 quick polls, "finish this sentence", and short list questions.
-4. For graphics, choose photo_queries: a photo of the player, coach or moment makes the graphic \
-far more eye-catching, so include them whenever the post is about specific people or teams. \
-Name the team and era that match the post (a college debate gets college photos).
+4. For graphics, choose photo_queries. Every graphic except a lineup must have a relevant photo: \
+it makes the post far more eye-catching. Search for the main player or coach, named with the team \
+and era that match the post (a college debate gets college photos). If the post is not about one \
+person, search for the team, stadium or moment instead.
 5. Call submit_post with the result. Graphic text must be short and punchy; the caption carries the rest.
 
 Before submitting, check the post against the page's voice guide below, especially the "Never" list.

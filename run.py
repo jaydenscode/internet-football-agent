@@ -9,6 +9,7 @@
   python run.py setup-facebook    # turn FB_USER_TOKEN in .env into a permanent Page token
   python run.py check             # verify the Facebook token
   python run.py samples           # render sample graphics for every template
+  python run.py photos            # test the photo search (nothing is posted)
 """
 import argparse
 import sys
@@ -16,12 +17,12 @@ import warnings
 
 warnings.filterwarnings("ignore", message=".*OpenSSL.*")
 
-from agent import config, facebook, graphics, scheduler, sources  # noqa: E402
+from agent import config, facebook, graphics, photos, scheduler, sources  # noqa: E402
 
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=["tick", "now", "plan", "trends", "check", "samples", "setup-facebook"])
+    ap.add_argument("command", choices=["tick", "now", "plan", "trends", "check", "samples", "setup-facebook", "photos"])
     g = ap.add_mutually_exclusive_group()
     g.add_argument("--evergreen", action="store_true")
     g.add_argument("--trending", action="store_true")
@@ -52,6 +53,11 @@ def main() -> int:
               f"Can post: {'yes' if info['can_post'] else 'NO - check your Page role'}")
     elif args.command == "samples":
         graphics.render_samples()
+    elif args.command == "photos":
+        queries = ["Bill Belichick North Carolina Tar Heels sideline", "Ohio State Buckeyes football game",
+                   "Tim Tebow Florida Gators", "Jalen Hurts Eagles"]
+        found = sum(1 for q in queries if photos.find_photo(q))
+        print(f"[photos] found a photo for {found} of {len(queries)} searches")
     return 0
 
 

@@ -15,7 +15,7 @@ on:
         description: "What to run"
         type: choice
         default: loop
-        options: [loop, tick, now, now --evergreen, now --trending, plan, trends, check]
+        options: [loop, tick, now, now --evergreen, now --trending, plan, trends, check, photos]
       minutes:
         description: "How long a loop run lasts before handing over (minutes)"
         default: "330"

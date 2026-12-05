@@ -7,7 +7,7 @@ Templates:
   lineup        - build-your-lineup / rank-these list with slots
   stat          - one giant number with context
 
-All graphics are original designs (text + shapes) so nothing here reuses other people's photos.
+Graphics are original layouts (text + shapes); photos, when given, come from agent/photos.py.
 """
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
