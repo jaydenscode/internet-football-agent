@@ -48,8 +48,14 @@ Treat the Page token like a password.
    **post-…** artifact to see the graphic and caption it would have posted.
 5. When you like what you see, change the `DRY_RUN` variable to `false`. Done: it now posts on its own schedule.
 
-GitHub runs the scheduler every 30 minutes; most runs just check the plan and exit. That uses about 1,500 of the
-2,000 free Actions minutes a private repo gets each month. Scheduled runs can start a few minutes late when GitHub is busy.
+**How it stays running:** GitHub's built-in timer turned out to skip most runs, so the agent runs itself instead.
+A "loop" run stays on for about 5.5 hours, checks every 10 minutes whether a post is due, and starts the next loop run
+just before it ends. An hourly GitHub timer is kept only as a safety net that restarts the loop if it ever stops.
+The repo is public so these runs are free (public repos get unlimited Actions minutes). Keys stay in GitHub secrets
+and never appear in the code or logs.
+
+**To pause posting:** set the `DRY_RUN` variable to `true` (it keeps running but posts nothing). **To stop it completely:**
+Actions → "Football page agent" → **⋯ → Disable workflow**, then cancel the running "loop" run.
 
 ---
 

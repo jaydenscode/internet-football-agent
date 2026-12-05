@@ -1,28 +1,40 @@
 name: Football page agent
 
+# How it keeps running: a "loop" run stays on for about 5.5 hours, checking every 10 minutes
+# whether a post is due (the agent itself decides: 3-5 per day, max 5). Just before it ends it
+# starts the next loop run, so there is always one running. GitHub's own timer below is only a
+# safety net that restarts the chain if it ever stops; it is too unreliable to depend on.
+# To stop the agent: cancel the running "loop" run in the Actions tab and disable this workflow.
+
 on:
   schedule:
-    # Every 30 minutes. The agent itself decides whether a post is due (3-5 per day).
-    - cron: "13,43 * * * *"
+    - cron: "17 * * * *"   # watchdog: restarts the loop if no loop is running
   workflow_dispatch:
     inputs:
       command:
         description: "What to run"
         type: choice
-        default: tick
-        options: [tick, now, now --evergreen, now --trending, plan, trends, check]
+        default: loop
+        options: [loop, tick, now, now --evergreen, now --trending, plan, trends, check]
 
 permissions:
   contents: write   # lets the agent save its post history back to the repo
+  actions: write    # lets the loop start its own next run
 
+# Only one loop at a time. A watchdog or relay run that arrives while a loop is running waits,
+# and a newer waiting run replaces an older one, so the chain can never multiply.
+# One-off commands (now, check, ...) run on their own without waiting for the loop.
 concurrency:
-  group: football-agent
+  group: ${{ (github.event_name == 'schedule' || inputs.command == 'loop') && 'football-loop' || format('football-once-{0}', github.run_id) }}
   cancel-in-progress: false
+
+env:
+  COMMAND: ${{ github.event_name == 'schedule' && 'loop' || inputs.command }}
 
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 355
     env:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
@@ -48,19 +60,39 @@ jobs:
           mkdir -p assets/fonts
           [ -f assets/fonts/Anton-Regular.ttf ] || curl -sfL -o assets/fonts/Anton-Regular.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf
           [ -f assets/fonts/ArchivoBlack-Regular.ttf ] || curl -sfL -o assets/fonts/ArchivoBlack-Regular.ttf https://github.com/google/fonts/raw/main/ofl/archivoblack/ArchivoBlack-Regular.ttf
-
-      - name: Run agent
-        run: python run.py ${{ github.event.inputs.command || 'tick' }}
-
-      - name: Save post history
-        if: always()
-        run: |
           git config user.name "football-agent"
           git config user.email "football-agent@users.noreply.github.com"
-          git add data/
-          git diff --cached --quiet || (git commit -q -m "agent: update post history [skip ci]" && git push -q)
 
-      - name: Keep the generated post for review
+      - name: Run agent
+        run: |
+          save() {
+            git add data/
+            if ! git diff --cached --quiet; then
+              git commit -q -m "agent: update post history [skip ci]"
+              git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q || echo "[save] push failed; will retry"
+            fi
+          }
+          if [ "$COMMAND" != "loop" ]; then
+            status=0
+            python run.py $COMMAND || status=$?
+            save
+            exit $status
+          fi
+          end=$((SECONDS + 330 * 60))       # 5.5 hours, then hand over to the next run
+          while [ $SECONDS -lt $end ]; do
+            git pull -q --rebase origin "${GITHUB_REF_NAME}" || true
+            python run.py tick || echo "[loop] tick failed; will try again next round"
+            save
+            sleep 600
+          done
+
+      - name: Start the next loop run
+        if: ${{ !cancelled() && env.COMMAND == 'loop' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run post.yml --ref "${GITHUB_REF_NAME}" -f command=loop
+
+      - name: Keep the generated posts for review
         if: always()
         uses: actions/upload-artifact@v4
         with:
