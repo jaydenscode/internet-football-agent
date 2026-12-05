@@ -117,5 +117,36 @@
     ],
     "photos": [],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-05",
+    "time": "13:03",
+    "post_id": "521972034336183_122198406638746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "this_or_that",
+    "topic_key": "sec-title-georgia-vs-texas-2026",
+    "title": "Who wins the final SEC title game?",
+    "caption": "The LAST SEC Championship Game ever kicks off at 3 CT, and it's No. 1 Georgia vs No. 3 Texas in Atlanta \ud83d\udd25\nGeorgia is 3-0 against Texas since the Horns joined the SEC, and that includes the 22-19 OT title game in 2024.\nDoes Texas finally flip it, or do the Dawgs go 4-0? \ud83d\udc40\nWho you got: Georgia or Texas?\n#CFB #SECChampionship",
+    "why": "The biggest game of Championship Saturday kicks off in a couple of hours, so both fanbases will pile into the comments with a pick before kickoff.",
+    "sources": [
+      "https://georgiadogs.com/news/2026/11/30/football-georgia-to-battle-texas-for-third-straight-sec-title",
+      "https://www.secsports.com/news/2026/11/georgia-texas-set-for-rematch-in-35th-and-final-sec-football-championship-game",
+      "https://www.rollingstone.com/tv-movies/tv-movie-news/stream-texas-georgia-2026-sec-championship-game-free-2026-1235668725/",
+      "https://www.cbssports.com/betting/news/texas-georgia-odds-prediction-time-spread-2026-sec-championship-game-picks-line-best-bets/"
+    ],
+    "photos": [
+      {
+        "query": "Georgia Bulldogs football 2026",
+        "url": "https://s.yimg.com/ny/api/res/1.2/e.07O62Azt1DF34rwHZo3w--/YXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTU0MDtjZj13ZWJw/https://media.zenfs.com/en/georgia_bulldogs_on_si_articles_224/f307963fbe1d1d6b9225615971dbd614",
+        "page": "https://sports.yahoo.com/articles/georgia-bulldogs-projected-amongst-most-192717749.html"
+      },
+      {
+        "query": "Texas Longhorns football 2026",
+        "url": "https://s.yimg.com/ny/api/res/1.2/m0lwjWePclxGsCBeq2yNQg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTY0MDtjZj13ZWJw/https://media.zenfs.com/en/longhorns_wire_usa_today_articles_557/aba9b957cc690f628a4d9e3bec4a24ac",
+        "page": "https://sports.yahoo.com/articles/texas-longhorns-db-graceson-littleton-005549877.html"
+      }
+    ],
+    "dry_run": false
   }
 ]
