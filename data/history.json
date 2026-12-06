@@ -148,5 +148,32 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-05",
+    "time": "19:04",
+    "post_id": "521972034336183_122198431580746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "hot_take",
+    "topic_key": "wake-forest-upsets-miami-acc-title-fake-fg",
+    "title": "Miami's fake FG was the worst call of the season",
+    "caption": "Miami called a fake field goal in the 4th quarter of the LAST ACC title game ever... and it blew up on them \ud83d\ude33\n\nWake Forest took over, Gio Lopez led them down the field for the game-winning field goal, and the Deacs won 34-31. They're ACC champs for the first time since 2006, and they snapped a 67-game losing streak vs AP top-10 teams.\n\nMiami never won an ACC title game. Now it never will.\n\nWorst call of the 2026 season, or are we overreacting? \ud83e\udd14 #CFB #ACCChampionship",
+    "why": "Everyone saw Miami's fake field goal go wrong in the last ACC title game ever, so Canes fans, Wake fans and neutral fans will all have something to say about whether it was the worst call of the year.",
+    "sources": [
+      "https://www.nbcsports.com/college-football/news/gio-lopez-and-no-7-wake-forest-battle-back-to-beat-no-4-miami-34-31-for-acc-title-cfp-berth",
+      "https://abcnews.com/Sports/wireStory/gio-lopez-7-wake-forest-battle-back-beat-138693797",
+      "https://sports.yahoo.com/college-football/live/no-6-miamis-fourth-quarter-fake-field-goal-backfires-as-no-7-wake-forest-beats-hurricanes-for-acc-title-203912688.html",
+      "https://sports.yahoo.com/college-football/articles/gio-lopez-leads-way-mvp-002358564.html",
+      "https://sports.yahoo.com/college-football/articles/miami-hurricanes-still-cfp-losing-202348465.html"
+    ],
+    "photos": [
+      {
+        "query": "Mario Cristobal Miami Hurricanes",
+        "url": "https://s.yimg.com/lo/mysterio/api/59238c4c8c0a8e6ffc0cab5fb9649bf10a1afd095ccb9173a6010acf2f7653d7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https://media.zenfs.com/en/essentiallysports_articles_591/f230f0957aca3155d1b3504b40a5c7d1.jpg",
+        "page": "https://sports.yahoo.com/college-football/articles/mario-cristobal-miami-allegedly-spent-011432469.html"
+      }
+    ],
+    "dry_run": false
   }
 ]
