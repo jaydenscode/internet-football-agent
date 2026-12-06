@@ -206,5 +206,31 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-06",
+    "time": "17:25",
+    "post_id": "521972034336183_122198513546746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "hot_take",
+    "topic_key": "shedeur-browns-upset-bengals-qb1",
+    "title": "Shedeur is the Browns' QB1. Debate over.",
+    "caption": "Shedeur Sanders just high-stepped all over the AFC North leaders \ud83d\ude33\n\n14 of 21, 209 yards, 2 TDs, no picks, plus 75 rushing yards in a 27-10 upset of the Bengals. Browns are 7-5 and very much alive.\n\nFans say the Deion high-step on his 27-yard scramble cost him some yards. Worth it. Even Todd Monken says the kid has \"an aura about him.\"\n\nShould Shedeur be the Browns' QB1 in 2027: yes or no? \ud83e\udd14\n#Browns #NFL",
+    "why": "Shedeur is one of the most polarizing QBs in football, and a viral Deion high-step plus a big upset win gives both his fans and his doubters a reason to argue about whether he's the Browns' long-term QB1.",
+    "sources": [
+      "https://www.cbssports.com/nfl/news/shedeur-sanders-browns-history-bengals-upset-nfl-playoffs/",
+      "https://bleacherreport.com/articles/25542265-shedeur-sanders-explains-honoring-deion-high-stepping-viral-video-after-dads-tough-year",
+      "https://bleacherreport.com/articles/25542246-shedeur-sanders-has-aura-about-him-browns-todd-monken-says-after-win-vs-bengals",
+      "https://athlonsports.com/nfl/browns-shedeur-sanders-bengals-burrow-pressure-watson"
+    ],
+    "photos": [
+      {
+        "query": "Shedeur Sanders Cleveland Browns",
+        "url": "https://viralsportsnews.net/wp-content/uploads/2026/08/2026-08-15T211029Z_1703671324_MT1USATODAY29592678_RTRMADP_3_NFL-CLEVELAND-BROWNS-AT-CHICAGO-BEARS-1-scaled.jpg",
+        "page": "https://viralsportsnews.net/browns-shedeur-sanders-lands-big-news-before-bengals-game/"
+      }
+    ],
+    "dry_run": false
   }
 ]
