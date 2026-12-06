@@ -5,8 +5,9 @@
     {
       "time": "2026-12-06T11:53:00-06:00",
       "note": "Lunch break: debates and this-or-that posts do well.",
-      "status": "pending",
-      "attempts": 0
+      "status": "done",
+      "attempts": 1,
+      "post_id": "521972034336183_122198493890746688"
     },
     {
       "time": "2026-12-06T17:22:00-06:00",

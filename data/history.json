@@ -175,5 +175,36 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-06",
+    "time": "11:55",
+    "post_id": "521972034336183_122198493890746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "this_or_that",
+    "topic_key": "cfp-bracket-indiana-at-byu",
+    "title": "CFP Round 1: No. 9 Indiana at No. 8 BYU",
+    "caption": "The Big Ten champs have to go on the ROAD? \ud83d\ude33\n\nDefending national champ Indiana (11-2) got the 9 seed, so they're headed to No. 8 BYU (10-2) in the first round. The winner gets No. 1 Georgia.\n\nWho you got: Indiana or BYU? \ud83c\udfc8\n\n#CFB #CFBPlayoff",
+    "why": "The bracket just dropped, and a Big Ten champ and defending national champ having to play on the road is the bracket's most argued-over decision, so both fan bases will pile in with picks.",
+    "sources": [
+      "https://sports.yahoo.com/college-football/live/college-football-playoff-bracket-live-updates-rankings-reveal-who-will-make-the-12-team-field-160608524.html",
+      "https://sports.yahoo.com/college-football/articles/12-team-college-football-playoff-173743119.html",
+      "https://www.cbssports.com/college-football/news/college-football-playoff-live-updates-rankings-bracket-2026-bowl-games/live/",
+      "https://sports.yahoo.com/college-football/articles/tennessee-makes-college-football-playoff-173045666.html"
+    ],
+    "photos": [
+      {
+        "query": "Indiana Hoosiers football",
+        "url": "https://s.yimg.com/lo/mysterio/api/26f2b107264531bb5eebce185f1ac4d2ef4d8800ec4533703837ee3cb94c156c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https://media.zenfs.com/en/sb_nation_articles_115/21057939cad4cbd4675f4ac475a11159.jpg",
+        "page": "https://sports.yahoo.com/college-football/articles/indiana-football-beats-purdue-41-033004979.html"
+      },
+      {
+        "query": "BYU Cougars football",
+        "url": "https://www.sltrib.com/resizer/v2/ZURO5WOY3VDIPAGUD5NALDEPNM.JPG?auth=3f22c21788387451808d902ce58aa8a9638646d02f8b19f690674802d26e1511&width=1786&quality=88",
+        "page": "https://www.sltrib.com/sports/byu-cougars/2026/11/14/byu-football-beats-baylor-28-7/"
+      }
+    ],
+    "dry_run": false
   }
 ]
