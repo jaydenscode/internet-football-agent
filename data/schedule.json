@@ -1,27 +1,24 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "target": 3,
   "slots": [
     {
-      "time": "2026-12-05T08:26:00-06:00",
-      "note": "Morning scroll: good for a news recap of what happened overnight or a quick debate.",
-      "status": "done",
-      "attempts": 1,
-      "post_id": "521972034336183_122198400746746688"
-    },
-    {
-      "time": "2026-12-05T12:40:00-06:00",
+      "time": "2026-12-06T11:53:00-06:00",
       "note": "Lunch break: debates and this-or-that posts do well.",
-      "status": "done",
-      "attempts": 1,
-      "post_id": "521972034336183_122198406638746688"
+      "status": "pending",
+      "attempts": 0
     },
     {
-      "time": "2026-12-05T19:01:00-06:00",
+      "time": "2026-12-06T17:22:00-06:00",
+      "note": "After work/school: hot takes and trending reactions.",
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "time": "2026-12-06T18:51:00-06:00",
       "note": "Prime time: biggest audience; use the strongest post (trending if anything is hot).",
-      "status": "done",
-      "attempts": 1,
-      "post_id": "521972034336183_122198431580746688"
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
