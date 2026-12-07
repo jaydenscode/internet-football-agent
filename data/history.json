@@ -259,5 +259,35 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-07",
+    "time": "08:25",
+    "post_id": "521972034336183_122198575436746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "this_or_that",
+    "topic_key": "cfp-bracket-georgia-vs-the-field",
+    "title": "Who wins the national title?",
+    "caption": "The bracket is set and Georgia is sitting at No. 1 \ud83c\udfc8\n\nSEC champ Georgia (12-1) leads the 12-team field, ahead of undefeated Utah (13-0), Notre Dame and Wake Forest. Defending champ Indiana is still alive, and Alabama and USC are watching from home \ud83d\udc40\n\nGeorgia or the field: who are you taking to win the natty? If you say the field, name your team \ud83d\udc47\n\n#CFB #CFP",
+    "why": "The bracket just came out and every fan base wants to argue whether No. 1 Georgia is the pick or their own team is the one to beat it.",
+    "sources": [
+      "https://sports.yahoo.com/college-football/articles/college-football-playoff-bracket-georgia-093659444.html",
+      "https://www.spokesman.com/stories/2026/dec/06/college-football-playoff-bracket-revealed-georgia-/",
+      "https://www.nbcnewyork.com/news/sports/ncaaf/college-football-playoff-bracket-seeds-matchups-bowl-games-2026-27/6580186/"
+    ],
+    "photos": [
+      {
+        "query": "Georgia Bulldogs football Kirby Smart",
+        "url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iWIHL.img?w=768&h=512&m=6&x=428&y=105&s=131&d=131",
+        "page": "https://www.msn.com/en-us/sports/football/kirby-smart-brutally-trolls-texas-in-georgia-s-statement-win-in-sec-title-game/ar-AA2iWBnv"
+      },
+      {
+        "query": "College Football Playoff national championship trophy",
+        "url": "https://s.yimg.com/lo/mysterio/api/7d7b752a1dfcd4f6c85de819ec38123089ac4d17dd7870dbb36f5ea48937c0b5/lightyear_networkapi/resizefill_w912_h912%3Bquality_80%3Bformat_webp/https://media.zenfs.com/en/texas_longhorns_on_si_videos_958/803e8bfd91fd327bdb3385b772a3c824.jpg",
+        "page": "https://sports.yahoo.com/college-football/articles/texas-longhorns-earn-no-5-173238700.html"
+      }
+    ],
+    "dry_run": false
   }
 ]
