@@ -232,5 +232,32 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-06",
+    "time": "18:56",
+    "post_id": "521972034336183_122198518940746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "headline",
+    "topic_key": "bears-beat-jaguars-10-2-nfc-top-seed",
+    "title": "Bears roll Jaguars 27-9 for their 7th straight win",
+    "caption": "The Bears are 10-2. Yes, THOSE Bears. \ud83d\udc3b\n\nCaleb Williams started slow, then threw 3 TDs. The defense picked off Trevor Lawrence 3 times, and Chicago beat the Jags 27-9 in the rain. That's 7 wins in a row.\n\nNext up: a race with the 11-1 Niners for the NFC's No. 1 seed \ud83d\udc40\n\nWho gets the 1 seed: Bears or 49ers?\n#DaBears #NFL",
+    "why": "The Bears are 10-2 and winning in big games, and Chicago vs. San Francisco for the NFC's No. 1 seed gets both fan bases and the doubters arguing in the comments.",
+    "sources": [
+      "https://www.espn.com/nfl/recap/_/gameId/401873100",
+      "https://www.dailyherald.com/2026/12/06/chicago-bears-jacksonville-jaguars-week-13-updates/",
+      "https://www.chicagobears.com/video/full-highlights-bears-27-9-win-over-jaguars",
+      "https://www.cbssports.com/nfl/news/bears-vs-jaguars-live-updates-score-highlights/live/",
+      "https://bleacherreport.com/articles/25541925-nfl-playoff-bracket-picture-2026-27-and-afc-nfc-standings-after-week-13-early-slate"
+    ],
+    "photos": [
+      {
+        "query": "Caleb Williams Chicago Bears",
+        "url": "https://s.yimg.com/lo/mysterio/api/1c3dd77da30d7ef01e9663ef45d9053828b8f3c94c6dc35f4340b8a1f701d841/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https://media.zenfs.com/en/gridiron_heroics_307/e2a4536253bafc9dc13b978779b0c2f8.jpg",
+        "page": "https://sports.yahoo.com/nfl/articles/espn-nfl-analysts-points-chicago-125113918.html"
+      }
+    ],
+    "dry_run": false
   }
 ]
