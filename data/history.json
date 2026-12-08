@@ -334,5 +334,29 @@
     ],
     "photos": [],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-08",
+    "time": "17:00",
+    "post_id": "521972034336183_122198707730746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "hot_take",
+    "topic_key": "jerry-jones-keeps-schottenheimer-after-seahawks-loss",
+    "title": "Firing Schottenheimer won't fix Dallas. Jerry's the problem.",
+    "caption": "\"Not any reason, just because I won't.\" \ud83d\ude33\n\nThat's Jerry Jones on keeping Brian Schottenheimer after Seattle beat Dallas 36-10 and dropped the Cowboys to 5-8.\n\nSchotty is 12-18-1 and signed through 2028. But is the head coach really the problem, or is it the owner who's also the GM? \ud83e\udd14\n\nWho's more to blame for this Cowboys season: Schottenheimer or Jerry?\n#Cowboys #NFL",
+    "why": "Cowboys fans are furious and everyone else loves piling on, so \"blame the coach or blame Jerry\" will split the comments.",
+    "sources": [
+      "https://www.espn.com/nfl/story/_/id/50720240/jones-adamant-cowboys-make-coaching-change-season",
+      "https://www.upi.com/Sports_News/NFL/2026/12/08/Cowboys-Jerry-Jones-shocked-no-coaching-change/6601796732682"
+    ],
+    "photos": [
+      {
+        "query": "Jerry Jones",
+        "url": "https://s.yimg.com/lo/mysterio/api/c72980237e5e0a3a6a27198e2b36c536692b70ec30100a1e2e91ff5a7149731d/lightyear_networkapi/resizefill_w782_h521%3Bquality_80%3Bformat_webp/https://media.zenfs.com/en/heavy_214/9e8a4ab70c74767f0ba11d5253112849.jpg",
+        "page": "https://sports.yahoo.com/nfl/articles/jerry-jones-makes-admission-ll-184320747.html"
+      }
+    ],
+    "dry_run": false
   }
 ]
