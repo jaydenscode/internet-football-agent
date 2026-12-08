@@ -289,5 +289,32 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-07",
+    "time": "19:40",
+    "post_id": "521972034336183_122198618798746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "hot_take",
+    "topic_key": "austin-simmons-declares-2027-draft",
+    "title": "Austin Simmons is QB1 in the 2027 draft",
+    "caption": "Austin Simmons is officially NFL bound \ud83d\udc40\n\nPer ESPN's Adam Schefter, the Mizzou lefty is giving up his last year of eligibility after throwing for 3,078 yards and 28 TDs (most in the SEC) with just 6 INTs.\n\nHe only has 14 college starts... but the arm is real.\n\nIs he QB1 in the 2027 draft, or does someone else go first? \ud83e\udd14\n#CFB #NFLDraft #Mizzou",
+    "why": "It's the night's most-covered story, and \"who's QB1 in the 2027 draft?\" with Arch Manning, Mestemaker and Carr in the mix gets every fanbase arguing.",
+    "sources": [
+      "https://sports.yahoo.com/nfl/articles/mizzou-quarterback-austin-simmons-declares-222340249.html",
+      "https://www.foxnews.com/outkick-sports/missouri-tigers-quarterback-austin-simmons-declares-2027-nfl-draft",
+      "https://sports.yahoo.com/college-football/breaking-news/article/missouri-qb-austin-simmons-is-reportedly-declaring-for-the-2027-nfl-draft-221538838.html",
+      "https://bleacherreport.com/articles/25542692-austin-simmons-reportedly-declaring-2027-nfl-draft-what-missouri-qbs-projected-draft-stock",
+      "https://sparkscouting.substack.com/p/2027-nfl-draft-quarterback-rankings"
+    ],
+    "photos": [
+      {
+        "query": "Austin Simmons Missouri Tigers",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/austin-simmons-missouri-tigers-quarterback-warmup-scaled.jpg?ve=1&tl=1",
+        "page": "https://www.foxnews.com/outkick-sports/missouri-tigers-quarterback-austin-simmons-declares-2027-nfl-draft"
+      }
+    ],
+    "dry_run": false
   }
 ]

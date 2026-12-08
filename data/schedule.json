@@ -12,8 +12,9 @@
     {
       "time": "2026-12-07T19:34:00-06:00",
       "note": "Prime time: biggest audience; use the strongest post (trending if anything is hot).",
-      "status": "pending",
-      "attempts": 0
+      "status": "done",
+      "attempts": 1,
+      "post_id": "521972034336183_122198618798746688"
     },
     {
       "time": "2026-12-07T22:06:00-06:00",
