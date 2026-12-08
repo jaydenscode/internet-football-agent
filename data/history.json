@@ -316,5 +316,23 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-07",
+    "time": "22:11",
+    "post_id": "521972034336183_122198632124746688",
+    "kind": "trending",
+    "format": "text",
+    "template": null,
+    "topic_key": "heisman-finalists-2026",
+    "title": "Smith, Mensah, Dampier, Lopez: who wins the Heisman?",
+    "caption": "Four players headed to New York. Only one leaves with the bronze man \ud83c\udfc6\n\nJeremiah Smith (Ohio State WR) comes in as the heavy favorite. Darian Mensah (Miami), Devon Dampier (Utah's undefeated squad) and Gio Lopez (Wake Forest's first-ever finalist) are all QBs.\n\nWho's taking home the Heisman Saturday: Smith, Mensah, Dampier or Lopez? \ud83d\udc40\n\n#Heisman #CFB",
+    "why": "A four-way Heisman poll with one big favorite and three QBs makes every fanbase show up to argue for its guy or call an upset.",
+    "sources": [
+      "https://www.cbssports.com/college-football/news/2026-heisman-trophy-finalists-jeremiah-smith-darian-mensah/",
+      "https://www.ncaa.com/news/football/article/2026-12-07/2026-heisman-trophy-finalists-dampier-lopez-mensah-smith-named-top-four"
+    ],
+    "photos": [],
+    "dry_run": false
   }
 ]
