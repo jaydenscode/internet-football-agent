@@ -358,5 +358,38 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-08",
+    "time": "20:12",
+    "post_id": "521972034336183_122198721998746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "this_or_that",
+    "topic_key": "week14-power-rankings-49ers-vs-field",
+    "title": "Super Bowl pick: 49ers or the field?",
+    "caption": "The 49ers are 11-1 and No. 1 in basically every Week 14 power ranking \ud83d\udc40\nBrock Purdy threw 4 TDs against the Giants, and the Bills just got swept by Tommy DeVito's Patriots.\nAre the Niners inevitable, or is somebody taking them down in January?\nSuper Bowl pick: 49ers or the field? \ud83c\udfc8\n\n#NFL #FTTB",
+    "why": "The 49ers sit No. 1 in pretty much every power ranking this week, so \"49ers or the field\" gets Niners fans defending them and every other fan base arguing their own team can beat them.",
+    "sources": [
+      "https://www.nfl.com/news/nfl-power-rankings-week-14-2026-nfl-season",
+      "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-power-rankings",
+      "https://www.cbssports.com/nfl/powerrankings/",
+      "https://x.com/NFL_Stats/status/2130291261923856894",
+      "https://www.sharpfootballanalysis.com/analysis/nfl-power-rankings/",
+      "https://bleacherreport.com/articles/25542567-br-experts-week-14-nfl-power-rankings"
+    ],
+    "photos": [
+      {
+        "query": "Brock Purdy",
+        "url": "https://media.nbcsportsbayarea.com/2026/12/Brock-Purdy-Getty.jpg?quality=85&strip=all&resize=1200%2C675",
+        "page": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/overreactions-week-13-brock-purdy/1986553/"
+      },
+      {
+        "query": "Lombardi Trophy",
+        "url": "https://phantom-marca.unidadeditorial.es/c9734db93f2efcbbd186cf50cdd55417/resize/1320/f/jpg/assets/multimedia/imagenes/2023/02/10/16760527603177.jpg",
+        "page": "https://www.marca.com/en/nfl/super-bowl/2023/02/10/63e68e92ca4741562e8b45f3.html"
+      }
+    ],
+    "dry_run": false
   }
 ]
