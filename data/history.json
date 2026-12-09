@@ -464,5 +464,30 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-09",
+    "time": "17:12",
+    "post_id": "521972034336183_122198806964746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "stat",
+    "topic_key": "week14-clinching-scenarios-nobody-clinched",
+    "title": "Teams that have clinched a playoff spot with five weeks left in the 2026 season.",
+    "caption": "Five weeks left and NOT ONE team has clinched a playoff spot yet \ud83d\udc40\n\nThat could change Sunday. The 11-1 49ers lock up the NFC West if they beat the Rams.\nThe 10-2 Bills can clinch too, but they need a win at Green Bay plus losses by the Bengals AND Browns.\n\nWho punches their ticket first: Niners or Bills? \ud83c\udfc8\n#NFL #NFLPlayoffs",
+    "why": "Every fan base with a playoff shot wants to argue about who locks up a spot first and whether their team is next, with five weeks left.",
+    "sources": [
+      "https://www.si.com/nfl/playoffs/week-14-clinching-scenarios-49ers-nfc-west",
+      "https://www.nfl.com/news/playoff-clinching-scenarios-week-14-2026-nfl-season",
+      "https://sports.yahoo.com/nfl/breaking-news/article/nfl-week-14-playoff-scenarios-49ers-can-win-nfc-west-with-win-over-rams-bills-can-clinch-with-win-and-help-220934602.html"
+    ],
+    "photos": [
+      {
+        "query": "NFL playoff football stadium crowd",
+        "url": "https://wallpaperaccess.com/full/301353.jpg",
+        "page": "https://wallpaperaccess.com/nfl"
+      }
+    ],
+    "dry_run": false
   }
 ]
