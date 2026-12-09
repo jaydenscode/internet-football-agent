@@ -438,5 +438,31 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-09",
+    "time": "12:12",
+    "post_id": "521972034336183_122198788586746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "hot_take",
+    "topic_key": "jeremiah-smith-might-return-ohio-state-2027",
+    "title": "Jeremiah Smith is just teasing. He's gone.",
+    "caption": "Jeremiah Smith on going pro: \"I might come back.\" \ud83d\udc40\n\nHe just won the Walter Camp Award, he's the Heisman favorite, and draft analysts expect him to go at or near the top of the 2027 draft. He says he still hasn't decided.\n\nOur take: he's just messing with Buckeye fans. He's gone.\n\nDoes Smith play another snap in Columbus? Yes or no? \ud83c\udfc8\n\n#CFB #GoBucks",
+    "why": "The likely No. 1 pick teasing a return to college gets Buckeye fans dreaming and everyone else saying no chance, and it's an easy yes/no to answer at lunch.",
+    "sources": [
+      "https://thecomeback.com/college-football/i-might-come-back-jeremiah-smith-teases-possible-return-to-ohio-state.html",
+      "https://larrybrownsports.com/featured/jeremiah-smith-leaves-door-open-ohio-state-return/781605",
+      "https://www.hitc.com/jeremiah-smiths-take-on-potentially-skipping-the-nfl-draft-for-ohio-state-return-has-fans-talking/",
+      "https://sports.yahoo.com/college-football/articles/ohio-state-wr-jeremiah-smith-014040717.html"
+    ],
+    "photos": [
+      {
+        "query": "Jeremiah Smith Ohio State Buckeyes",
+        "url": "https://heavy.com/wp-content/uploads/2026/11/michigan-v-ohio-state-columbus-ohio-november-28-jeremiah-smith-4.jpg?quality=15&strip=all&w=1100",
+        "page": "https://heavy.com/sports/college-football/ohio-state-buckeyes/ohio-state-makes-jeremiah-smith-announcement-after-what-he-did-against-michigan/"
+      }
+    ],
+    "dry_run": false
   }
 ]
