@@ -406,5 +406,37 @@
     "sources": [],
     "photos": [],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-09",
+    "time": "08:51",
+    "post_id": "521972034336183_122198773958746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "this_or_that",
+    "topic_key": "cfb-hof-2026-donald-vs-suh",
+    "title": "New Hall of Famers: best college DT?",
+    "caption": "Aaron Donald is officially a College Football Hall of Famer \ud83c\udfc8\nHe went in last night in Vegas, and so did Ndamukong Suh. That's two of the scariest D-linemen college football has ever seen, in the same class.\nDonald at Pitt won the Nagurski, Bednarik, Outland AND Lombardi in one season. Suh at Nebraska was eating whole offensive lines.\nYou need one in his college prime: who are you taking? \ud83d\udc40\n#CFB #H2P #GBR",
+    "why": "Two all-time-great college DTs went into the Hall in the same class, so Pitt and Nebraska fans (and every D-line fan) will argue over who was scarier.",
+    "sources": [
+      "https://pittsburghpanthers.com/news/2026/12/9/aaron-donald-inducted-into-college-football-hall-of-fame",
+      "https://www.on3.com/sites/pitt-sports-news/news/pat-narduzzi-commends-aaron-donald-before-college-football-hof-induction/",
+      "https://www.cfbhall.com/news-and-happenings/news/2026-college-football-hall-of-fame-class-announced-by-national-football-foundation/",
+      "https://www.dailygazette.com/leader_herald/ap/sports/heisman-winner-mark-ingram-star-dls-ndamukong-suh-and-aaron-donald-will-enter-college-football/article_521deb7d-9b18-5b3e-b77c-23f3e7c32237.html",
+      "https://gohuskies.com/news/2026/12/8/petersen-kreutz-officially-inducted-into-college-football-hall-of-fame"
+    ],
+    "photos": [
+      {
+        "query": "Aaron Donald Pitt Panthers",
+        "url": "https://pittnews.com/wp-content/uploads/2018/02/S_Aaron-Donals_File-Photo_1-900x642.jpg",
+        "page": "https://pittnews.com/article/127758/sports/aaron-donald-pitt-pros/"
+      },
+      {
+        "query": "Ndamukong Suh Nebraska Cornhuskers",
+        "url": "https://s.yimg.com/lo/mysterio/api/568aee02bd96201fdc1181d3a404bae0d3e0b74bb42ef2a6638dd7ae46850350/lightyear_networkapi/resizefill_w960%3Bquality_80%3Bformat_webp/https://media.zenfs.com/en/cornhuskers_wire_usa_today_articles_194/526530dbfd93a21330f00f79a31629c8",
+        "page": "https://sports.yahoo.com/articles/nebraska-lands-four-huskers-espns-101553867.html"
+      }
+    ],
+    "dry_run": false
   }
 ]
