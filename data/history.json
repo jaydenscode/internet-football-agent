@@ -391,5 +391,20 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-08",
+    "time": "22:01",
+    "post_id": "521972034336183_122198731178746688",
+    "kind": "evergreen",
+    "format": "graphic",
+    "template": "lineup",
+    "topic_key": "all-time-cfb-lineup-any-era",
+    "title": "Your all-time college football team",
+    "caption": "One player per spot. Any era, any school. Build the greatest college football team ever \ud83c\udfc8\n\nQB, RB, WR, TE, edge rusher, LB, DB and the head coach. No repeats from the same school.\n\nWho's on your squad?\n\n#CFB #CollegeFootball",
+    "why": "Building an all-time college lineup gets every fanbase in the comments backing their school's legends and arguing with everyone else's picks, which fits a late-night nostalgia slot.",
+    "sources": [],
+    "photos": [],
+    "dry_run": false
   }
 ]
