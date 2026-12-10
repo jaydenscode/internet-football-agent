@@ -529,5 +529,36 @@
     "sources": [],
     "photos": [],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-10",
+    "time": "09:13",
+    "post_id": "521972034336183_122198874140746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "this_or_that",
+    "topic_key": "herbert-reaction-mcdaniel-fired-blame",
+    "title": "Chargers are 1-11. Whose fault is it?",
+    "caption": "Mike McDaniel got fired after 12 games. Justin Herbert's response: \"It is what it is.\" \ud83d\ude33\n\nThe Chargers are 1-11, 31st in points per game, and Herbert is responsible for 15 of the team's 24 turnovers.\n\nFans are roasting Herbert for shrugging it off. So who's really to blame for this offense: Herbert or McDaniel? \ud83d\udc40\n\n#Chargers #NFL",
+    "why": "Fans are already split over Herbert's shrug after McDaniel's firing, so a simple \"who's to blame\" pick gets both sides into the comments.",
+    "sources": [
+      "https://collegefootballnetwork.com/nfl/fans-tear-into-chargers-qb-justin-herbert-over-it-is-what-it-is-comments-on-mike-mcdaniels-firing/",
+      "https://sports.yahoo.com/nfl/articles/fakest-humble-player-nfl-fans-122527075.html",
+      "https://www.cbssports.com/nfl/news/chargers-fire-offensive-coordinator-mike-mcdaniel/",
+      "https://www.nfl.com/news/mike-mcdaniel-chargers-fire-offensive-coordinator"
+    ],
+    "photos": [
+      {
+        "query": "Justin Herbert Los Angeles Chargers",
+        "url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j36rx.img?w=768&h=512&m=6",
+        "page": "https://www.msn.com/en-us/news/other/justin-herbert-chargers-offense-immediately-improve-with-firing-of-mike-mcdaniel/ar-AA2j38Zw"
+      },
+      {
+        "query": "Mike McDaniel Chargers offensive coordinator",
+        "url": "https://nypost.com/wp-content/uploads/sites/2/2026/09/offensive-co-ordinator-mike-mcdaniel-141489616.jpg?w=737",
+        "page": "https://nypost.com/2026/09/17/sports/chargers-oc-mike-mcdaniels-hilarious-nap-request-for-maxx-crosby/"
+      }
+    ],
+    "dry_run": false
   }
 ]
