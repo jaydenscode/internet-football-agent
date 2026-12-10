@@ -514,5 +514,20 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-09",
+    "time": "22:03",
+    "post_id": "521972034336183_122198826092746688",
+    "kind": "evergreen",
+    "format": "graphic",
+    "template": "lineup",
+    "topic_key": "all-time-nfl-offense-one-per-franchise",
+    "title": "All-time NFL offense: 1 player per team",
+    "caption": "Late-night draft: build your all-time NFL offense \ud83c\udfc8\n\nThe catch: only ONE player per franchise. No stacking the Niners, no all-Patriots team.\n\nQB, RB, two WRs, TE, LT. Who are you taking? \ud83d\udc40\n#NFL",
+    "why": "Everyone has an all-time NFL offense in their head, and the one-player-per-franchise rule forces hard choices that fans will argue about.",
+    "sources": [],
+    "photos": [],
+    "dry_run": false
   }
 ]
