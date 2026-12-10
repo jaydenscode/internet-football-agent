@@ -1,41 +1,36 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "target": 5,
   "slots": [
     {
-      "time": "2026-12-09T08:47:00-06:00",
+      "time": "2026-12-10T09:05:00-06:00",
       "note": "Morning scroll: good for a news recap of what happened overnight or a quick debate.",
-      "status": "done",
-      "attempts": 1,
-      "post_id": "521972034336183_122198773958746688"
+      "status": "pending",
+      "attempts": 0
     },
     {
-      "time": "2026-12-09T12:10:00-06:00",
+      "time": "2026-12-10T11:55:00-06:00",
       "note": "Lunch break: debates and this-or-that posts do well.",
-      "status": "done",
-      "attempts": 1,
-      "post_id": "521972034336183_122198788586746688"
+      "status": "pending",
+      "attempts": 0
     },
     {
-      "time": "2026-12-09T17:07:00-06:00",
+      "time": "2026-12-10T16:11:00-06:00",
       "note": "After work/school: hot takes and trending reactions.",
-      "status": "done",
-      "attempts": 1,
-      "post_id": "521972034336183_122198806964746688"
+      "status": "pending",
+      "attempts": 0
     },
     {
-      "time": "2026-12-09T19:21:00-06:00",
+      "time": "2026-12-10T19:05:00-06:00",
       "note": "Prime time: biggest audience; use the strongest post (trending if anything is hot).",
-      "status": "done",
-      "attempts": 1,
-      "post_id": "521972034336183_122198815892746688"
+      "status": "pending",
+      "attempts": 0
     },
     {
-      "time": "2026-12-09T21:58:00-06:00",
+      "time": "2026-12-10T22:43:00-06:00",
       "note": "Late night: nostalgia, build-your-lineup, all-time debates.",
-      "status": "done",
-      "attempts": 1,
-      "post_id": "521972034336183_122198826092746688"
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
