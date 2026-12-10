@@ -585,5 +585,32 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-10",
+    "time": "16:14",
+    "post_id": "521972034336183_122198907584746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "hot_take",
+    "topic_key": "dickert-michigan-coaches-wake-cfp",
+    "title": "Letting Dickert coach the Rose Bowl is the right call",
+    "caption": "Jake Dickert is Michigan's new head coach\u2026 and he's still coaching Wake Forest in the Rose Bowl on Jan. 1 \ud83d\udc40\n\nHe went 21-5 in two years, won the ACC and got Wake its first-ever playoff berth. He earned the right to finish it.\n\nRight call, or should Wake have moved on the minute he took the job? \ud83e\udd14\n\n#CFB #GoBlue #GoDeacs",
+    "why": "Coaches leaving mid-playoff is one of the most heated debates in college football, and Michigan fans, Wake fans and neutrals will all have an opinion.",
+    "sources": [
+      "https://www.cbssports.com/college-football/news/will-jake-dickert-coach-wake-forest-college-football-playoff-2026/",
+      "https://www.on3.com/news/jake-dickert-will-coach-wake-forest-in-college-football-playoff-after-accepting-michigan-job/",
+      "https://www.espn.com/contributor/adam-schefter/ff6139f6f7653",
+      "https://www.tsn.ca/ncaa/article/report-michigan-finalizing-deal-with-wake-forests-dickert-n1-50744343/",
+      "https://godeacs.com/news/2026/12/6/football-california-bound-no-4-wake-forest-set-for-cfp-quarterfinals-contest-at-the-the-rose-bowl"
+    ],
+    "photos": [
+      {
+        "query": "Jake Dickert Wake Forest Demon Deacons",
+        "url": "https://s.yimg.com/lo/mysterio/api/5e1fab5e51dadd8535f2cb9c4be188ed6643efda6c6f6cf69ea01fbb2fb65713/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https://media.zenfs.com/en/detroit_news_articles_230/491bd512be5b57662bbfde7732a975a8.jpg",
+        "page": "https://sports.yahoo.com/college-football/articles/michigan-appears-turn-jake-dickert-141735272.html"
+      }
+    ],
+    "dry_run": false
   }
 ]
