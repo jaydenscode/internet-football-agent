@@ -560,5 +560,30 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-10",
+    "time": "12:03",
+    "post_id": "521972034336183_122198886884746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "stat",
+    "topic_key": "jeremiah-smith-ap-player-of-year-2026",
+    "title": "Jeremiah Smith is the AP College Football Player of the Year.",
+    "caption": "Jeremiah Smith just added AP Player of the Year to the trophy case \ud83c\udfc6\n\n94 catches, a nation-leading 1,572 yards and a Big Ten record 20 TD grabs.\n\nBest college WR season you've ever watched, or does someone top it? \ud83d\udc40\n\n#GoBucks #CFB",
+    "why": "Fresh award news plus a monster stat line invites fans to argue whether it's the best college WR season ever and name their own picks (DeVonta, Ja'Marr, Crabtree, etc.).",
+    "sources": [
+      "https://www.espn.com/college-football/story/_/id/50742789/ohio-state-star-wr-jeremiah-smith-named-ap-player-year",
+      "https://www.ksl.com/article/51651098/ohio-state-star-receiver-jeremiah-smith-is-the-ap-player-of-the-year-in-college-football",
+      "https://sports.yahoo.com/college-football/articles/jeremiah-smith-wins-big-ten-170723434.html"
+    ],
+    "photos": [
+      {
+        "query": "Jeremiah Smith Ohio State Buckeyes",
+        "url": "https://athlonsports.com/.image/MjY6MDAwMDAwMDAxNzMyNTgz/ohio-state-buckeyes-wide-receiver-jeremiah-smith-4-runs-the-ball-in-the-first-half-of-the-ncaa-football-game-at-ohio-stadium.jpg?profile=w2560&ar=16-9",
+        "page": "https://athlonsports.com/college-football/ohio-state-jeremiah-smith-ap-big-ten-offensive-player-year-heisman-trophy"
+      }
+    ],
+    "dry_run": false
   }
 ]
