@@ -489,5 +489,30 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-09",
+    "time": "19:22",
+    "post_id": "521972034336183_122198815892746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "headline",
+    "topic_key": "kittle-message-vols-fans-iowa-tennessee-cfp",
+    "title": "Kittle to Vols fans: 'Not one thing you can do about it'",
+    "caption": "George Kittle just poked Rocky Top \ud83d\udc40\n\nThe former Hawkeye sent a message to Tennessee fans before No. 11 Iowa's first-ever College Football Playoff game, a Round 1 trip to No. 6 Tennessee at Neyland.\n\nFerentz ball in Knoxville\u2026 who you got, Iowa or Tennessee? \ud83c\udfc8\n\n#CFB #Hawkeyes #GBO",
+    "why": "A 49ers star poking a huge SEC fanbase ahead of a playoff game gets Vols and Hawkeyes fans arguing in the comments, and NFL fans pile on too.",
+    "sources": [
+      "https://atozsports.com/nashville/volunteers/vols-iowa-tight-end-49ers-george-kittle-tennessee-fans-college-football-playoff/",
+      "https://www.si.com/college/tennessee/football/fans-react-to-tennessee-s-official-college-football-matchup-and-seeding-01m965b7tynq",
+      "https://sports.yahoo.com/college-football/articles/iowa-football-fans-react-hawkeyes-180122369.html"
+    ],
+    "photos": [
+      {
+        "query": "George Kittle",
+        "url": "https://athlonsports.com/.image/t_share/MjEyNDcxODE1NTA1NzE2ODY0/usatsi_25121431.jpg",
+        "page": "https://athlonsports.com/nfl/san-francisco-49ers/george-kittle-responds-49ers-nick-bosa-post-5-words"
+      }
+    ],
+    "dry_run": false
   }
 ]
