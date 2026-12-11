@@ -638,5 +638,20 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-10",
+    "time": "22:43",
+    "post_id": "521972034336183_122198932124746688",
+    "kind": "evergreen",
+    "format": "text",
+    "template": null,
+    "topic_key": "greatest-national-title-game-ever",
+    "title": "Greatest national title game ever?",
+    "caption": "The playoff starts next week, so let's settle this tonight \ud83c\udfc8\n\nGreatest national title game ever:\nA) Texas vs USC, Rose Bowl \ud83e\udd18 (Vince Young's 4th-down run)\nB) Ohio State vs Miami, Fiesta Bowl (2OT)\nC) Clemson vs Alabama, 2017 (Renfrow with 1 second left)\nD) Alabama vs Georgia, 2018 (Tua off the bench, 2nd-and-26 in OT)\n\nWhich one you got? \ud83d\udc40\n\n#CFB #CFP",
+    "why": "With the CFP starting next week, a late-night nostalgia list gets every fan base arguing for the title game they remember best.",
+    "sources": [],
+    "photos": [],
+    "dry_run": false
   }
 ]

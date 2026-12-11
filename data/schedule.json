@@ -33,8 +33,9 @@
     {
       "time": "2026-12-10T22:43:00-06:00",
       "note": "Late night: nostalgia, build-your-lineup, all-time debates.",
-      "status": "pending",
-      "attempts": 0
+      "status": "done",
+      "attempts": 1,
+      "post_id": "521972034336183_122198932124746688"
     }
   ]
 }
