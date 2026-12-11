@@ -612,5 +612,31 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-10",
+    "time": "19:13",
+    "post_id": "521972034336183_122198917886746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "headline",
+    "topic_key": "tnf-vikings-at-patriots-cousins-gillette-rematch",
+    "title": "Kirk Cousins returns to Foxborough... for the 2nd time this season",
+    "caption": "Kirk Cousins is back at Gillette Stadium for the SECOND time this season \ud83d\ude33\n\nWeek 5 with the Raiders: Patriots 45, Raiders 17. Tonight he's wearing purple for a 9-3 Vikings team.\n\nTommy DeVito and the 7-5 Pats have won two straight.\n\nRevenge game, or another beatdown in Foxborough? Drop your final score \ud83d\udc47\ud83c\udfc8\n\n#SKOL #Patriots #TNF",
+    "why": "The game kicks off right now in prime time, and Cousins' odd second trip to Foxborough this season gives both fan bases an easy final-score prediction to argue about.",
+    "sources": [
+      "https://www.vikings.com/news/nfl-expert-picks-patriots-rematch-kirk-cousins-week-14",
+      "https://www.vikings.com/news/how-to-watch-listen-to-stream-patriots-week-14",
+      "https://www.wpri.com/sports/patriots-new-england-nation/patriots-prepare-for-vikings-second-matchup-with-kirk-cousins-this-season/",
+      "https://www.si.com/nfl/patriots/onsi/patriots-can-lean-on-previous-experience-vs-vikings-qb-kirk-cousins"
+    ],
+    "photos": [
+      {
+        "query": "Kirk Cousins",
+        "url": "https://heavy.com/wp-content/uploads/2026/12/atlanta-falcons-v-minnesota-vikings-minneapolis-minnesota-november-29-kirk-cousins.jpg?quality=65&strip=all&w=780",
+        "page": "https://heavy.com/sports/nfl/minnesota-vikings/kirk-cousins-homecoming-message-instagram/"
+      }
+    ],
+    "dry_run": false
   }
 ]
