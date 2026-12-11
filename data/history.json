@@ -679,5 +679,31 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-11",
+    "time": "12:54",
+    "post_id": "521972034336183_122198992670746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "this_or_that",
+    "topic_key": "wake-forest-bars-dickert-cfp-kramer-interim",
+    "title": "Wake benches Dickert for the CFP. Right call?",
+    "caption": "Jake Dickert wanted to coach Wake Forest in the Playoff. Wake Forest said no thanks \ud83d\ude33\n\nA day after Dickert took the Michigan job, AD John Currie announced he won't coach the Deacons going forward. Assistant head coach Justin Kramer will be interim coach for the No. 4 Deacons' Rose Bowl run.\n\nRight call by Wake, or should Dickert have been allowed to finish what he built? \ud83e\udd14\n\n#CFB #WakeForest #CFP",
+    "why": "The Dickert story is the most-covered story in college football today, and this reverses what everyone expected yesterday. Loyalty vs. \"you already left\" is an easy A-or-B argument fans will pick a side on.",
+    "sources": [
+      "https://www.espn.com/college-football/story/_/id/50752767/jake-dickert-coach-wake-forest-cfp",
+      "https://www.cbssports.com/college-football/news/will-jake-dickert-coach-wake-forest-college-football-playoff-2026/",
+      "https://www.spokesman.com/stories/2026/dec/11/jake-dickert-wont-coach-wake-forest-in-college-foo/",
+      "https://www.on3.com/news/wake-forest-ahc-justin-kramer-named-interim-head-coach-for-college-football-playoff-run/"
+    ],
+    "photos": [
+      {
+        "query": "John Currie Wake Forest athletic director",
+        "url": "https://cdn.britannica.com/29/117629-050-1EF9CC9B/John-Calvin.jpg",
+        "page": "https://www.britannica.com/topic/education/Education-in-the-earliest-civilizations"
+      }
+    ],
+    "dry_run": false
   }
 ]
