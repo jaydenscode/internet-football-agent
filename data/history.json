@@ -653,5 +653,31 @@
     "sources": [],
     "photos": [],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-11",
+    "time": "08:14",
+    "post_id": "521972034336183_122198970368746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "hot_take",
+    "topic_key": "tnf-vikings-patriots-10-9-abolish-tnf",
+    "title": "It's time to kill Thursday Night Football",
+    "caption": "Vikings 10, Patriots 9. That was your Thursday Night Football. \ud83d\ude33\n\n4 interceptions, 13 punts, 1 touchdown. The highlight was a 60-yard field goal.\n\nMinnesota's defense earned it and the Vikes are 10-3, but fans are already calling for TNF to be abolished.\n\nKeep Thursday games or kill them? \ud83e\udd14\n#NFL #TNF",
+    "why": "Everyone who watched last night's ugly 10-9 game has an opinion on Thursday Night Football, and \"keep it or kill it\" is an easy, heated question to answer.",
+    "sources": [
+      "https://sports.yahoo.com/nfl/articles/thursday-night-football-vikings-hold-043649969.html",
+      "https://collegefootballnetwork.com/nfl/worst-game-of-the-season-leagues-worst-product-nfl-fans-call-to-abolish-thursday-night-football-after-patriots-vs-vikings/",
+      "https://www.newsbreak.com/the-mirror-us-1900780/5062040838055-amazon-faces-backlash-as-nfl-fans-claim-patriots-vikings-is-worst-tnf-of-all-time",
+      "https://sports.yahoo.com/nfl/articles/vikings-defeat-patriots-10-9-045543461.html"
+    ],
+    "photos": [
+      {
+        "query": "Vikings Patriots Thursday Night Football Gillette Stadium",
+        "url": "https://s.yimg.com/lo/mysterio/api/c4a646b840ff08937efb3b3df8f985fc94645008c2c922ca713778e744ecc84b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https://media.zenfs.com/en/vikings_territory_articles_315/dafc9598a340046612bd5cd51867f9bb.jpg",
+        "page": "https://sports.yahoo.com/articles/vikings-reveal-step-1-quarterback-161500321.html"
+      }
+    ],
+    "dry_run": false
   }
 ]
