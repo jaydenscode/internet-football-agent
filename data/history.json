@@ -705,5 +705,30 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-11",
+    "time": "17:35",
+    "post_id": "521972034336183_122199010298746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "stat",
+    "topic_key": "laporta-lions-extension-76m",
+    "title": "The Lions locked up Sam LaPorta with a 4-year extension.",
+    "caption": "Detroit just backed up the Brinks truck for Sam LaPorta \ud83d\udcb0\n\n4 years, $76 million. That's $19M a year to keep him in Honolulu blue. He was in the last year of his rookie deal.\n\nIs LaPorta worth $19M a year: YES or NO? \ud83e\udd14\n\n#OnePride #NFL",
+    "why": "A big-money TE deal right before Week 14 gets Lions fans and everyone else arguing about whether he's worth it and where he ranks among tight ends.",
+    "sources": [
+      "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sam-laporta-lions-agree-to-four-year-extension",
+      "https://www.wsbtv.com/sports/sam-laporta-detroit/TXKKULWOYI6Z7DAGER23ILL4GQ/",
+      "https://www.prideofdetroit.com/detroit-lions-news/184764/detroit-lions-sam-laporta-agree-4-year-contract-extension"
+    ],
+    "photos": [
+      {
+        "query": "Sam LaPorta Detroit Lions",
+        "url": "https://www.thebiglead.com/wp-content/uploads/2026/11/USA-TODAY-Network-96-1536x1024.jpg",
+        "page": "https://www.thebiglead.com/lions-sam-laporta-agree-massive-4-year-contract-extension/"
+      }
+    ],
+    "dry_run": false
   }
 ]

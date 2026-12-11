@@ -19,8 +19,9 @@
     {
       "time": "2026-12-11T17:30:00-06:00",
       "note": "After work/school: hot takes and trending reactions.",
-      "status": "pending",
-      "attempts": 0
+      "status": "done",
+      "attempts": 1,
+      "post_id": "521972034336183_122199010298746688"
     },
     {
       "time": "2026-12-11T19:51:00-06:00",
