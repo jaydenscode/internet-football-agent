@@ -829,5 +829,31 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-12",
+    "time": "17:17",
+    "post_id": "521972034336183_122199100910746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "headline",
+    "topic_key": "brian-kelly-hired-western-michigan",
+    "title": "Brian Kelly is back... at Western Michigan",
+    "caption": "Brian Kelly went from Death Valley to the CBS booth to... Kalamazoo \ud83d\ude33\n\nWestern Michigan just hired the former Notre Dame & LSU coach to replace Lance Taylor, who left for Maryland. Plot twist: Kelly used to coach their rival, Central Michigan \ud83d\udc40\n\nHow many seasons until he wins the MAC: 1, 2, or never? \ud83c\udfc8\n#CFB #MACtion",
+    "why": "Brian Kelly going from Notre Dame and LSU to the MAC is the top story of the day, and everyone has an opinion on whether it's a smart reset or a big step down. A quick \"how many years until he wins the MAC?\" question makes it easy to comment.",
+    "sources": [
+      "https://www.on3.com/news/western-michigan-hire-brian-kelly-next-head-coach/",
+      "https://www.saturdaydownsouth.com/news/college-football/brian-kelly-hired-as-western-michigan-head-coach/",
+      "https://wwmt.com/sports/content/western-michigan-hires-three-time-coach-of-the-year-brian-kelly-as-head-football-coach",
+      "https://sports.yahoo.com/college-football/articles/brian-kelly-named-head-coach-200721282.html"
+    ],
+    "photos": [
+      {
+        "query": "Brian Kelly",
+        "url": "https://img.icons8.com/fluent/1200/microsoft-teams-2025.jpg",
+        "page": "https://news-usa.today/microsoft-teams-abused-in-help-desk-impersonation-attacks-rising-cyber-threat-to-enterprises/"
+      }
+    ],
+    "dry_run": false
   }
 ]
