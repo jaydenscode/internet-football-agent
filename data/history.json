@@ -757,5 +757,20 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-11",
+    "time": "21:25",
+    "post_id": "521972034336183_122199026222746688",
+    "kind": "evergreen",
+    "format": "text",
+    "template": null,
+    "topic_key": "most-electric-heisman-season-all-time",
+    "title": "Most electric Heisman season ever?",
+    "caption": "Heisman weekend. Let's settle the real question \ud83c\udfc6\n\nBo in '85. Barry in '88. Tebow in '07. Cam in '10. Lamar in '16. Burrow in '19. Everybody has the one season they'll never shut up about.\n\nFinish the sentence: \"The most electric Heisman season I ever watched was ___.\" \ud83d\udc40\n\n#CFB #Heisman",
+    "why": "It's an easy fill-in-the-blank that gets every generation of fans arguing for their guy, from Bo and Barry to Lamar and Burrow, on the night before the Heisman.",
+    "sources": [],
+    "photos": [],
+    "dry_run": false
   }
 ]
