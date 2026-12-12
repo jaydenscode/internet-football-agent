@@ -772,5 +772,36 @@
     "sources": [],
     "photos": [],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-12",
+    "time": "08:05",
+    "post_id": "521972034336183_122199061154746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "this_or_that",
+    "topic_key": "mestemaker-declares-2027-draft-vs-simmons",
+    "title": "2027 Draft: Who's QB1?",
+    "caption": "He never started a game at QB in high school. Now he might go No. 1 overall \ud83d\ude33\n\nDrew Mestemaker is declaring for the 2027 NFL Draft and skipping the Pop-Tarts Bowl. He went from North Texas walk-on to leading the Big 12 with 3,926 yards and 34 TD passes at Oklahoma State.\n\nMissouri's Austin Simmons already declared too. You need a franchise QB. Who you taking? \ud83e\udd14\n\n#NFLDraft #CFB #GoPokes",
+    "why": "The walk-on-to-No.-1-pick story is fresh news, and it sets up a direct QB1 debate with Austin Simmons, who declared earlier this week. Fans of both schools and every QB-needy NFL team will weigh in.",
+    "sources": [
+      "https://www.espn.com/nfl/story/_/id/50759288/oklahoma-state-mestemaker-projected-qb1-entering-nfl-draft",
+      "https://sports.yahoo.com/nfl/articles/drew-mestemaker-declares-2027-nfl-132858504.html",
+      "https://sports.yahoo.com/college-football/breaking-news/article/potential-no-1-pick-oklahoma-state-qb-drew-mestemaker-declares-for-2027-nfl-draft-135628958.html",
+      "https://abc17news.com/sports/2026/12/09/austin-simmons-officially-declares-for-the-2027-nfl-draft"
+    ],
+    "photos": [
+      {
+        "query": "Drew Mestemaker Oklahoma State Cowboys",
+        "url": "https://statico.profootballnetwork.com/wp-content/uploads/2026/12/08211136/oklahoma-state-qb-drew-mestemaker-12-09-26-3840x2845.jpg",
+        "page": "https://www.profootballnetwork.com/oklahoma-state-qb-drew-mestemake-jets-2027-nfl-draft/"
+      },
+      {
+        "query": "Austin Simmons Missouri Tigers",
+        "url": "https://atozsports.com/wp-content/uploads/2026/12/2026-10-10T164755Z_2038511600_MT1USATODAY30046730_RTRMADP_3_NCAA-FOOTBALL-TEXAS-A-AMP-M-AT-MISSOURI-1536x1024.jpg",
+        "page": "https://atozsports.com/college-football/missouri-tigers-football-news-qb-austin-simmons-made-a-2027-nfl-draft-decision-i-hate-and-history-shows-why-it-could-backfire-on-him/"
+      }
+    ],
+    "dry_run": false
   }
 ]
