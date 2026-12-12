@@ -730,5 +730,32 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-11",
+    "time": "19:56",
+    "post_id": "521972034336183_122199018836746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "headline",
+    "topic_key": "cfb-awards-2026-smith-dampier-heisman-eve",
+    "title": "Jeremiah Smith wins the Walter Camp AND the Biletnikoff",
+    "caption": "Jeremiah Smith just picked up two more trophies \ud83c\udfc6\ud83c\udfc6\nHe won the Walter Camp Player of the Year AND the Biletnikoff. Utah's Devon Dampier took the Davey O'Brien as the nation's best QB.\nOh, and Jake Dickert won Coach of the Year for the Wake team he won't coach in the Playoff \ud83d\ude33\nThe Heisman is tomorrow night. Is it Smith's to lose, or does Dampier pull it off? \ud83d\udc40\n#CFB #Heisman",
+    "why": "The Heisman is tomorrow, and with Smith sweeping two awards while Dampier took the QB award, fans can pick a side before the ceremony.",
+    "sources": [
+      "https://sports.yahoo.com/college-football/articles/2026-college-football-awards-full-005723089.html",
+      "https://sports.yahoo.com/college-football/articles/2026-college-football-awards-full-000518545.html",
+      "https://www.on3.com/news/2026-college-football-awards-full-list-of-winners/",
+      "https://www.thescore.com/ncaaf/news/3680156/winners-from-the-2026-college-football-awards",
+      "https://www.cbssports.com/college-football/news/college-football-awards-2026-winners-where-to-watch/"
+    ],
+    "photos": [
+      {
+        "query": "Jeremiah Smith Ohio State Buckeyes",
+        "url": "https://s.yimg.com/lo/mysterio/api/0691241cb7c40899aaede56f6a0aff73a1489bb1bfe759fe6e3324ce17fa9a9f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https://media.zenfs.com/en/ohio_state_buckeyes_on_si_925/bef4ad2b6a074773c689f2882a2158cd.jpg_up.jpg",
+        "page": "https://sports.yahoo.com/college-football/articles/ohio-state-wr-jeremiah-smith-014040717.html"
+      }
+    ],
+    "dry_run": false
   }
 ]
