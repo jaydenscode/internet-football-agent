@@ -803,5 +803,31 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-12",
+    "time": "13:16",
+    "post_id": "521972034336183_122199083324746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "hot_take",
+    "topic_key": "orlovsky-blames-joe-brady-josh-allen-slump",
+    "title": "Josh Allen's slump is on Joe Brady",
+    "caption": "Dan Orlovsky says Joe Brady is calling plays like Josh Allen is a rookie \ud83d\udc40\n\nFans are roasting Orlovsky as a full-time Allen apologist. Allen himself says he hasn't been himself lately.\n\nBills-Packers is Sunday night. So who's really to blame for the slump: Brady or Allen? \ud83e\udd14\n\n#BillsMafia #NFL",
+    "why": "Fans are already split on whether Orlovsky is right or just an Allen apologist, so this blame question gets both sides commenting right before Bills-Packers on SNF.",
+    "sources": [
+      "https://www.si.com/nfl/bills/onsi/week-14-dan-orlovsky-criticizes-bills-joe-brady-for-treating-josh-allen-like-rookie",
+      "https://sports.yahoo.com/nfl/articles/working-40-hour-week-josh-081726320.html",
+      "https://www.sportskeeda.com/nfl/news-calling-plays-like-josh-allen-rookie-dan-orlovsky-rips-joe-brady-s-game-management-amid-bills-qb-s-struggles",
+      "https://sports.yahoo.com/nfl/articles/buffalo-bills-coach-gets-blasted-172049287.html"
+    ],
+    "photos": [
+      {
+        "query": "Josh Allen",
+        "url": "https://www.audacy.com/media-library/josh-allen.jpg?id=68894176&width=1245&height=700&quality=70&coordinates=0%2C104%2C0%2C105",
+        "page": "https://www.audacy.com/wben/news/local/josh-allen-refuses-to-let-coach-take-blame-for-bills-shortcomings-saying-he-hasn-t-been-himself"
+      }
+    ],
+    "dry_run": false
   }
 ]
