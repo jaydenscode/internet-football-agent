@@ -920,5 +920,36 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-13",
+    "time": "12:37",
+    "post_id": "521972034336183_122199187076746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "this_or_that",
+    "topic_key": "belichick-nfl-return-rumors-glazer",
+    "title": "Belichick in 2027: NFL or stay at UNC?",
+    "caption": "Is Belichick about to trade Chapel Hill for an NFL sideline again? \ud83d\udc40\nBruschi says the NFL needs him. Glazer says it feels like the buzz is coming from Belichick's own camp more than from teams.\nYour team needs a coach in January. Do you call Bill? \ud83e\udd14\n#NFL #Belichick",
+    "why": "Belichick splits fans like almost nobody else, and with Bruschi saying the NFL needs him and Glazer saying the buzz is coming from his own camp, everybody has a take on whether he belongs back in the league.",
+    "sources": [
+      "https://www.foxsports.com/stories/nfl/bill-belichick-returning-nfl-jay-glazer-reveals-whos-driving-rumors",
+      "https://nfltraderumors.co/glazer-feels-like-bill-belichick-buzz-is-coming-more-from-his-camp-than-nfl-teams/",
+      "https://sports.yahoo.com/nfl/articles/bill-belichick-reportedly-open-nfl-172103870.html",
+      "https://www.espn.com/nfl/story/_/id/50768834/sources-mike-tomlin-contract-sought-nfl-teams"
+    ],
+    "photos": [
+      {
+        "query": "Bill Belichick New England Patriots sideline",
+        "url": "https://www.reviewjournal.com/wp-content/uploads/2024/01/18726527_web1_18726527-57df91e8ee60433da2fa1c9035958e6f.jpg?resize=900",
+        "page": "https://www.reviewjournal.com/sports/nfl/belichick-6-time-super-bowl-champion-head-coach-parts-ways-with-patriots-2979866/"
+      },
+      {
+        "query": "Bill Belichick North Carolina Tar Heels",
+        "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/09/1200/675/north-carolina-bill-belichick-090625-1.jpg?ve=1&tl=1",
+        "page": "https://www.foxnews.com/sports/bill-belichick-gets-first-home-win-north-carolina-head-coach"
+      }
+    ],
+    "dry_run": false
   }
 ]
