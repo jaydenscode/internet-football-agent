@@ -880,5 +880,20 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-12",
+    "time": "21:17",
+    "post_id": "521972034336183_122199121358746688",
+    "kind": "evergreen",
+    "format": "graphic",
+    "template": "lineup",
+    "topic_key": "all-time-nfl-defense-lineup",
+    "title": "Your all-time NFL defense",
+    "caption": "Offense sells jerseys. Defense wins in December. \ud83d\udd12\n\nYou already built the all-time offense. Now the other side of the ball: any era, one player per slot.\n\nWho's in your 8? \ud83d\udc47\n\n#NFL",
+    "why": "Every fan has a favorite defender from their era, so filling 8 all-time slots starts arguments between generations (LT vs. Reggie, Deion vs. Revis, Ray vs. Butkus).",
+    "sources": [],
+    "photos": [],
+    "dry_run": false
   }
 ]
