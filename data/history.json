@@ -895,5 +895,30 @@
     "sources": [],
     "photos": [],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-13",
+    "time": "08:07",
+    "post_id": "521972034336183_122199164162746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "stat",
+    "topic_key": "burrow-18-hits-no-fines-browns",
+    "title": "Hits on Joe Burrow vs. the Browns. Fines the NFL handed out for them: zero.",
+    "caption": "18 hits on Joe Burrow. Zero fines. \ud83d\ude33\n\nThe Browns hit him a career-high 18 times in their 27-10 win, and the NFL didn't fine any of them. Meanwhile, Bengals DT Johnathan Allen got fined for a hit on Shedeur Sanders. Bengals fans are NOT happy.\n\nDouble standard, or just good, physical football? \ud83e\udd14\n\n#Bengals #Browns #NFL",
+    "why": "Bengals and Browns fans will argue over whether this is a double standard or just clean, physical football, and everyone has an opinion on how the league protects QBs.",
+    "sources": [
+      "https://www.newsminimalist.com/articles/nfl-faces-fan-backlash-after-no-fines-for-browns-18-hits-on-joe-burrow-3be407ab",
+      "https://www.hitc.com/bengals-fans-fume-with-nfl-over-no-fines-after-joe-burrow-endured-18-hits-vs-browns/",
+      "https://www.essentiallysports.com/nfl-active-news-nfl-under-fire-for-taking-no-disciplinary-action-over-controversial-hits-on-joe-burrow-during-week-thirteen-clash/"
+    ],
+    "photos": [
+      {
+        "query": "Joe Burrow Bengals",
+        "url": "https://s.yimg.com/lo/mysterio/api/cc95e8cd6ce5a3263b1554fb0806d1d0b990dc5afd3d273a6e37d74a87f33a66/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https://media.zenfs.com/en/cincinnati_bengals_on_si_videos_481/a7cf152af796f9fb3a0a93db7370c681.jpg_up.jpg",
+        "page": "https://sports.yahoo.com/articles/joe-burrow-dominates-bengals-down-042610971.html"
+      }
+    ],
+    "dry_run": false
   }
 ]

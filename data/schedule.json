@@ -5,8 +5,9 @@
     {
       "time": "2026-12-13T08:03:00-06:00",
       "note": "Morning scroll: good for a news recap of what happened overnight or a quick debate.",
-      "status": "pending",
-      "attempts": 0
+      "status": "done",
+      "attempts": 1,
+      "post_id": "521972034336183_122199164162746688"
     },
     {
       "time": "2026-12-13T12:31:00-06:00",
