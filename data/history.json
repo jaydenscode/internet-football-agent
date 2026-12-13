@@ -855,5 +855,30 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-12",
+    "time": "19:36",
+    "post_id": "521972034336183_122199111974746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "stat",
+    "topic_key": "jeremiah-smith-wins-2026-heisman",
+    "title": "Jeremiah Smith just won the Heisman, joining a very short list of receivers.",
+    "caption": "It's official: Jeremiah Smith is your 2026 Heisman winner \ud83c\udfc6\n94 catches, 1,572 yards, 20 TDs. He's only the 5th true wide receiver to ever win it.\nJohnny Rodgers, Tim Brown, Desmond Howard, DeVonta Smith, Jeremiah Smith \ud83d\udc40\nWho's the best receiver of the five?\n#Heisman #CFB #GoBucks",
+    "why": "The Heisman was just awarded in prime time, and asking fans to rank the five receivers who've won it starts an argument across Ohio State, Michigan, Alabama, Notre Dame and Nebraska fans.",
+    "sources": [
+      "https://sports.yahoo.com/college-football/articles/breaking-jeremiah-smith-wins-2026-010215034.html",
+      "https://www.on3.com/teams/ohio-state-buckeyes/news/jeremiah-smith-wins-2026-heisman-trophy-wide-receiver-voting/",
+      "https://www.kptv.com/2026/12/13/ohio-states-jeremiah-smith-is-fifth-true-wide-receiver-win-heisman-trophy/"
+    ],
+    "photos": [
+      {
+        "query": "Jeremiah Smith Ohio State Buckeyes",
+        "url": "https://s.yimg.com/lo/mysterio/api/0691241cb7c40899aaede56f6a0aff73a1489bb1bfe759fe6e3324ce17fa9a9f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https://media.zenfs.com/en/ohio_state_buckeyes_on_si_925/bef4ad2b6a074773c689f2882a2158cd.jpg_up.jpg",
+        "page": "https://sports.yahoo.com/college-football/articles/ohio-state-wr-jeremiah-smith-014040717.html"
+      }
+    ],
+    "dry_run": false
   }
 ]
