@@ -1034,5 +1034,32 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-14",
+    "time": "16:49",
+    "post_id": "521972034336183_122199309638746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "headline",
+    "topic_key": "chuck-clark-suspended-one-game-latham-punch",
+    "title": "Lions' Chuck Clark suspended 1 game for punching JC Latham",
+    "caption": "Chuck Clark is going to miss Lions-Vikings on Sunday Night Football \ud83d\ude33\n\nThe NFL gave him 1 game without pay for punching JC Latham, then trying to charge back onto the field after he got ejected. He can still appeal.\n\nSome fans wanted a lot more. Dan Campbell says Clark didn't start it.\n\nOne game: too soft, too harsh, or about right? \ud83e\udd14\n#Lions #NFL",
+    "why": "Fans are split between people who wanted a much bigger ban and Lions fans who say Clark was provoked, so asking whether one game is too soft or too harsh gets both sides commenting.",
+    "sources": [
+      "https://abcnews.com/Sports/wireStory/lions-safety-chuck-clark-suspended-1-game-pay-138920144",
+      "https://sports.yahoo.com/nfl/articles/lions-chuck-clark-suspended-one-204344121.html",
+      "https://www.cbssports.com/nfl/news/chuck-clark-loses-mind-lions-safety-ejected-throwing-punch-jc-latham-ejection/",
+      "https://www.centraloregondaily.com/sports/lions-chuck-clark-suspended-for-one-game-after-punching-titans-jc-latham/article_bdf8ca00-538a-573c-8f7f-99ab23351ac2.html",
+      "https://sports.yahoo.com/nfl/articles/lions-chuck-clark-ejected-punching-160011749.html"
+    ],
+    "photos": [
+      {
+        "query": "Chuck Clark",
+        "url": "http://res.cloudinary.com/ybmedia/image/upload/c_crop,e_improve,h_1125,w_2000,x_0,y_60/c_fill,f_auto,h_900,q_auto,w_1600/v1/m/8/0/805be8a36a7d3360751238ba09c3b51eadb63fa3/detroit-lions-safety-chuck-clark-36-waves-fans-19.jpg",
+        "page": "https://www.yardbarker.com/nfl/articles/chuck_clark_breaks_his_silence_explains_what_triggered_him_to_go_after_ref_following_his_ejection_vs_titans/s1_17759_44708025"
+      }
+    ],
+    "dry_run": false
   }
 ]
