@@ -1003,5 +1003,36 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-14",
+    "time": "11:38",
+    "post_id": "521972034336183_122199285380746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "this_or_that",
+    "topic_key": "49ers-clinch-nfc-west-vs-bills-best-team",
+    "title": "Best team in football right now?",
+    "caption": "The Niners just became the first team to punch a playoff ticket \ud83c\udfc8\nThey beat the Rams 27-12 to win the NFC West with four games left. At 12-1, it's their best start since 1990.\nMeanwhile the Bills (11-2) held on to the AFC's top seed after that 40-37 thriller in Green Bay \ud83d\udc40\nOne of these two hoists the Lombardi. Who you got: 49ers or Bills?\n#NFL #FTTB #BillsMafia",
+    "why": "The playoff picture is the most-covered story today, and a straight A-or-B pick between the two No. 1 seeds gets both fanbases (and everyone who hates them) into the comments over lunch.",
+    "sources": [
+      "https://www.cbsnews.com/sanfrancisco/news/the-49ers-clinch-the-nfc-west-with-a-27-12-victory-over-the-rams/",
+      "https://www.sfchronicle.com/sports/49ers/article/49ers-crush-rams-27-12-clinch-nfc-west-title-4-22579150.php",
+      "https://www.foxsports.com/stories/nfl/nfl-playoff-picture-afc-nfc-seeds-week-14",
+      "https://www.profootballnetwork.com/afc-no-1-seed-race-bills-week-14-2026/"
+    ],
+    "photos": [
+      {
+        "query": "Brock Purdy 49ers",
+        "url": "https://library.sportingnews.com/styles/twitter_card_120x120/s3/2026-10/Brock Purdy - San Francisco 49ers IMAGN.JPG?itok=4i4hGay2",
+        "page": "https://www.sportingnews.com/us/nfl/san-francisco-49ers/news/brock-purdy-playing-giants-49ers-status-personal-reasons/65753d4e3b6288665f7404ab"
+      },
+      {
+        "query": "Josh Allen Buffalo Bills",
+        "url": "https://www.westhawaiitoday.com/wp-content/uploads/sites/8/2026/12/web1_Josh_A_BIlls.jpg",
+        "page": "https://www.westhawaiitoday.com/2026/12/14/sports/nfl-roundup-josh-allen-bills-make-17-point-comeback-to-stun-packers/"
+      }
+    ],
+    "dry_run": false
   }
 ]
