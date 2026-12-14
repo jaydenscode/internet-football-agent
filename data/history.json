@@ -951,5 +951,31 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-13",
+    "time": "18:57",
+    "post_id": "521972034336183_122199217556746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "hot_take",
+    "topic_key": "shedeur-16-straight-browns-beat-stefanski-falcons",
+    "title": "Shedeur should be Cleveland's QB in 2027. Period.",
+    "caption": "Shedeur Sanders started the game 16-for-16. No Browns QB has ever done that \ud83d\ude33\n\nHe finished 30-of-33 as Cleveland beat Kevin Stefanski's Falcons 27-13. The Browns are 8-5 and hold the 7th playoff spot.\n\nIs Shedeur the Browns' starter in 2027, or is it too early to say? \ud83d\udc40\n#Browns #NFL",
+    "why": "Shedeur divides fans more than almost any player, and a record day against the coach who used to coach him gives his fans and doubters something to argue about in prime time.",
+    "sources": [
+      "https://www.cbssports.com/nfl/news/shedeur-sanders-sets-franchise-record-as-browns-beat-falcons-27-13/",
+      "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/shedeur-sanders-browns-roll-to-27-13-victory-over-falcons",
+      "https://sports.yahoo.com/nfl/articles/browns-quarterback-breaks-franchise-record-205736318.html",
+      "https://abcnews.com/Sports/wireStory/shedeur-sanders-shines-browns-spoil-stefanskis-return-cleveland-138891088"
+    ],
+    "photos": [
+      {
+        "query": "Shedeur Sanders Cleveland Browns",
+        "url": "https://s.yimg.com/lo/mysterio/api/79e072892111db74fe4f811d1f7b40b6472798ec68cb4e3cdf885fa382ff792c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https://media.zenfs.com/en/pro_football_network_512/a54448cce26a7897b5a05d0925fe69c2.jpg",
+        "page": "https://sports.yahoo.com/nfl/articles/shedeur-sanders-handled-whole-lot-182319364.html"
+      }
+    ],
+    "dry_run": false
   }
 ]
