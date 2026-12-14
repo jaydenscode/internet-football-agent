@@ -977,5 +977,31 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-14",
+    "time": "08:18",
+    "post_id": "521972034336183_122199273662746688",
+    "kind": "trending",
+    "format": "graphic",
+    "template": "hot_take",
+    "topic_key": "josh-allen-fake-lambeau-leap-bills-packers",
+    "title": "Josh Allen's fake Lambeau Leap was earned",
+    "caption": "Down 17 at Lambeau. Five touchdowns. Game-winning sneak with 21 seconds left. Then a fake Lambeau Leap and a double thumbs down to the crowd \ud83d\ude33\n\nPackers fans are calling it bad sportsmanship. We call it earned.\n\nElite trolling or over the line? \ud83d\udc40\n\n#BillsMafia #GoPackGo #SNF",
+    "why": "Bills and Packers fans are already split on whether Allen's fake Lambeau Leap was great trolling or poor sportsmanship, and a defensible hot take gives both sides something to argue about.",
+    "sources": [
+      "https://sports.yahoo.com/nfl/article/josh-allen-trolls-packers-fans-with-fake-lambeau-leap-thumbs-down-taunt-after-game-winning-touchdown-133937204.html",
+      "https://www.foxnews.com/outkick-sports/bills-josh-allen-fakes-lambeau-leap-taunts-packers-fans-scoring-clutch-touchdown",
+      "https://www.dazn.com/en-GB/news/american-football/bills-packers-40-37-snf-recap-josh-allen-nfl-week-14/wclimnzeiesu1bdnyhf7j16in",
+      "https://sports.yahoo.com/nfl/articles/josh-allen-5-touchdowns-james-051424166.html"
+    ],
+    "photos": [
+      {
+        "query": "Josh Allen",
+        "url": "https://people.com/thmb/LTj9O1S7gmE4fNwswTsUmudmFUw=/4000x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(999x0:1001x2)/josh-allen-012625-12385893ba384aa1a26c64d5180feebb.jpg",
+        "page": "https://people.com/josh-allen-dishes-on-his-cheat-day-meals-and-his-go-to-pre-game-song-exclusive-11801959"
+      }
+    ],
+    "dry_run": false
   }
 ]
