@@ -1,34 +1,24 @@
 {
-  "date": "2026-12-16",
-  "target": 4,
+  "date": "2026-12-17",
+  "target": 3,
   "slots": [
     {
-      "time": "2026-12-16T09:02:00-06:00",
+      "time": "2026-12-17T08:19:00-06:00",
       "note": "Morning scroll: good for a news recap of what happened overnight or a quick debate.",
-      "status": "failed",
-      "attempts": 3,
-      "last_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci5eNKD4k1Jiom7vr5W4q'}"
+      "status": "pending",
+      "attempts": 0
     },
     {
-      "time": "2026-12-16T11:55:00-06:00",
-      "note": "Lunch break: debates and this-or-that posts do well.",
-      "status": "failed",
-      "attempts": 3,
-      "last_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci5sM6gjXLHdLH3x1Z5Uy'}"
+      "time": "2026-12-17T17:03:00-06:00",
+      "note": "After work/school: hot takes and trending reactions.",
+      "status": "pending",
+      "attempts": 0
     },
     {
-      "time": "2026-12-16T19:12:00-06:00",
+      "time": "2026-12-17T20:14:00-06:00",
       "note": "Prime time: biggest audience; use the strongest post (trending if anything is hot).",
-      "status": "failed",
-      "attempts": 3,
-      "last_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6SvP4zHGemyE43uF2bH'}"
-    },
-    {
-      "time": "2026-12-16T22:21:00-06:00",
-      "note": "Late night: nostalgia, build-your-lineup, all-time debates.",
-      "status": "failed",
-      "attempts": 3,
-      "last_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6gewQbhdcMQNJ17sz3Y'}"
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
