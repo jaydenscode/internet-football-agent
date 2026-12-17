@@ -13,8 +13,8 @@
       "time": "2026-12-17T17:03:00-06:00",
       "note": "After work/school: hot takes and trending reactions.",
       "status": "pending",
-      "attempts": 1,
-      "last_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci89PS3VMnbjhk76uER7v'}"
+      "attempts": 2,
+      "last_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci8AA3csHrFAUmT4LvMVy'}"
     },
     {
       "time": "2026-12-17T20:14:00-06:00",
