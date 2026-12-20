@@ -1,34 +1,24 @@
 {
-  "date": "2026-12-19",
-  "target": 4,
+  "date": "2026-12-20",
+  "target": 3,
   "slots": [
     {
-      "time": "2026-12-19T12:43:00-06:00",
-      "note": "Lunch break: debates and this-or-that posts do well.",
-      "status": "failed",
-      "attempts": 3,
-      "last_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiBcAgLGAhnz11WTq8qqo'}"
-    },
-    {
-      "time": "2026-12-19T16:31:00-06:00",
+      "time": "2026-12-20T15:33:00-06:00",
       "note": "After work/school: hot takes and trending reactions.",
-      "status": "failed",
-      "attempts": 3,
-      "last_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiBujWvcnwzsUVecvcifJ'}"
+      "status": "pending",
+      "attempts": 0
     },
     {
-      "time": "2026-12-19T18:57:00-06:00",
+      "time": "2026-12-20T19:52:00-06:00",
       "note": "Prime time: biggest audience; use the strongest post (trending if anything is hot).",
-      "status": "failed",
-      "attempts": 3,
-      "last_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiC7CSt56CvGy7FHNd3p5'}"
+      "status": "pending",
+      "attempts": 0
     },
     {
-      "time": "2026-12-19T21:57:00-06:00",
+      "time": "2026-12-20T22:03:00-06:00",
       "note": "Late night: nostalgia, build-your-lineup, all-time debates.",
-      "status": "failed",
-      "attempts": 3,
-      "last_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiCLvhoBpKLkEEBZaWHhx'}"
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
