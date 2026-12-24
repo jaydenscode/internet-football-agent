@@ -1,34 +1,24 @@
 {
-  "date": "2026-12-23",
-  "target": 4,
+  "date": "2026-12-24",
+  "target": 3,
   "slots": [
     {
-      "time": "2026-12-23T08:49:00-06:00",
-      "note": "Morning scroll: good for a news recap of what happened overnight or a quick debate.",
-      "status": "failed",
-      "attempts": 3,
-      "last_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiJseRmiYgEteaatK9Foa'}"
-    },
-    {
-      "time": "2026-12-23T12:07:00-06:00",
-      "note": "Lunch break: debates and this-or-that posts do well.",
-      "status": "failed",
-      "attempts": 3,
-      "last_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiK8wJLhsx48ndSso1iaw'}"
-    },
-    {
-      "time": "2026-12-23T16:18:00-06:00",
+      "time": "2026-12-24T15:50:00-06:00",
       "note": "After work/school: hot takes and trending reactions.",
-      "status": "failed",
-      "attempts": 3,
-      "last_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiKTzs4kTAnvFoTEvfnEW'}"
+      "status": "pending",
+      "attempts": 0
     },
     {
-      "time": "2026-12-23T19:49:00-06:00",
+      "time": "2026-12-24T20:29:00-06:00",
       "note": "Prime time: biggest audience; use the strongest post (trending if anything is hot).",
-      "status": "failed",
-      "attempts": 3,
-      "last_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiKk2qKVyVrdFH7QPaGGC'}"
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "time": "2026-12-24T22:22:00-06:00",
+      "note": "Late night: nostalgia, build-your-lineup, all-time debates.",
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
