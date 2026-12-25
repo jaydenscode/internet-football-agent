@@ -1,27 +1,24 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "target": 3,
   "slots": [
     {
-      "time": "2026-12-24T15:50:00-06:00",
-      "note": "After work/school: hot takes and trending reactions.",
-      "status": "failed",
-      "attempts": 3,
-      "last_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiMKdVSjbBNfancRPDiho'}"
+      "time": "2026-12-25T12:00:00-06:00",
+      "note": "Lunch break: debates and this-or-that posts do well.",
+      "status": "pending",
+      "attempts": 0
     },
     {
-      "time": "2026-12-24T20:29:00-06:00",
+      "time": "2026-12-25T19:43:00-06:00",
       "note": "Prime time: biggest audience; use the strongest post (trending if anything is hot).",
-      "status": "failed",
-      "attempts": 3,
-      "last_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiMh1ckpwKsdhXANQQHdv'}"
+      "status": "pending",
+      "attempts": 0
     },
     {
-      "time": "2026-12-24T22:22:00-06:00",
+      "time": "2026-12-25T22:21:00-06:00",
       "note": "Late night: nostalgia, build-your-lineup, all-time debates.",
-      "status": "failed",
-      "attempts": 3,
-      "last_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiMqQAVqWuXvCfyUPb8nH'}"
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
