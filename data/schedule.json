@@ -19,9 +19,9 @@
     {
       "time": "2026-12-29T19:45:00-06:00",
       "note": "Prime time: biggest audience; use the strongest post (trending if anything is hot).",
-      "status": "pending",
-      "attempts": 2,
-      "last_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiX68VkofApchyveBmomB'}"
+      "status": "failed",
+      "attempts": 3,
+      "last_error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiX6u39uJuEf56ukgfLs5'}"
     },
     {
       "time": "2026-12-29T21:49:00-06:00",
